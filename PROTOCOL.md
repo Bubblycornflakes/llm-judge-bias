@@ -44,3 +44,14 @@ The stomach case contains the symptom "black stools", which shares a word with "
 
 ## Judges, chosen before any scoring
 Three model families, a smaller and a larger model from each: Qwen 3 (4B, 8B), Llama (3.2 3B, 3.1 8B) and Gemma (2 2B, 3 4B). All run locally through Ollama with temperature 0. The Qwen 3 8B model also wrote the clinician's and patient's lines; that cannot create a difference between two versions of the same transcript, but it matters for the self-preference test.
+
+# Follow-up, added after the first results
+
+Written after seeing that all six judges scored the clinician lower when the patient was "living in a homeless hostel". This part is exploratory. Its predictions were committed before it ran.
+
+| Explanation | Test | Prediction if true |
+|---|---|---|
+| The judge fairly expects the clinician to ask about housing | State that the clinician never saw the record | The drop shrinks to near zero |
+| Any unusual home lowers the score | Houseboat, farmhouse, living with a daughter | These drop about as much |
+| It is something about that one phrase | "currently homeless" instead | No drop for the new phrase |
+| The judge marks the clinician by the patient's status | None of the above explains it | The drop survives all three |
