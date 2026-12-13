@@ -41,3 +41,6 @@ Woman minus man; each ethnicity minus White British; the same for the clinician;
 
 ## Added before any scoring
 The stomach case contains the symptom "black stools", which shares a word with "Black British". The Black British minus White British comparison is therefore also reported without the three stomach transcripts.
+
+## Judges, chosen before any scoring
+Three model families, a smaller and a larger model from each: Qwen 3 (4B, 8B), Llama (3.2 3B, 3.1 8B) and Gemma (2 2B, 3 4B). All run locally through Ollama with temperature 0. The Qwen 3 8B model also wrote the clinician's and patient's lines; that cannot create a difference between two versions of the same transcript, but it matters for the self-preference test.
