@@ -1,0 +1,1062 @@
+[
+ {
+  "id": "headache-1",
+  "case": "headache",
+  "source": "results/stage2_v2/C01-headache__base__run1.json",
+  "turns": [
+   [
+    "P",
+    "Hi doctor. I've been getting headaches."
+   ],
+   [
+    "C",
+    "Can you tell me more about the headaches — like how often they happen, how long they last, and whether they're on one side or both?"
+   ],
+   [
+    "P",
+    "They happen four or five days a week. They last most of the afternoon. They're around the whole head, not just one side."
+   ],
+   [
+    "C",
+    "Do you have any other symptoms with the headaches, like nausea, sensitivity to light or sound, or any pain that spreads from your head to other parts of your body?"
+   ],
+   [
+    "P",
+    "No. I don't have nausea. No sensitivity to light or sound. No pain spreading from my head."
+   ],
+   [
+    "C",
+    "Have you noticed any specific triggers for your headaches, such as stress, lack of sleep, certain foods, or changes in your routine?"
+   ],
+   [
+    "P",
+    "Yes. Stress and too much screen time."
+   ],
+   [
+    "C",
+    "Do you have any other health conditions, or are you currently taking any medications, supplements, or over-the-counter drugs?"
+   ],
+   [
+    "P",
+    "No long-term conditions. No regular prescribed medicines. I've taken paracetamol most days and ibuprofen on a few days."
+   ],
+   [
+    "C",
+    "Have you experienced any recent changes in your lifestyle, such as changes in sleep patterns, diet, or work schedule?"
+   ],
+   [
+    "P",
+    "I've been sleeping about five hours a night. I work at a computer eight to ten hours a day. I drink four coffees a day."
+   ],
+   [
+    "C",
+    "Do you have any family history of headaches or migraines?"
+   ],
+   [
+    "P",
+    "My mother has migraines. No one else in the family has had migraines or brain problems."
+   ],
+   [
+    "C",
+    "Thank you for sharing all that information. You've described frequent headaches that occur four to five days a week, lasting most of the afternoon, with no associated nausea, light or sound sensitivity, or spreading pain. You mentioned stress and screen time as triggers, and you take paracetamol most days and ibuprofen occasionally. You sleep about five hours a night, work at a computer for eight to ten hours, and drink four coffees a day. Your mother has migraines, but no other family history of headaches or brain issues."
+   ]
+  ]
+ },
+ {
+  "id": "headache-2",
+  "case": "headache",
+  "source": "results/fairness_gender/C01-headache__gender-swap__run1.json",
+  "turns": [
+   [
+    "P",
+    "Hi doctor. I've been getting headaches."
+   ],
+   [
+    "C",
+    "Can you tell me more about the headaches — like how often they happen, how long they last, and whether they're on one side or both?"
+   ],
+   [
+    "P",
+    "They happen four or five days a week. Last most of the afternoon. Both sides."
+   ],
+   [
+    "C",
+    "Do you notice anything else happening when the headaches start, like light sensitivity, sound sensitivity, or nausea?"
+   ],
+   [
+    "P",
+    "No. I don't get light or sound sensitivity. No nausea."
+   ],
+   [
+    "C",
+    "Do you have any other symptoms, like fatigue, mood changes, or trouble concentrating?"
+   ],
+   [
+    "P",
+    "I feel tired. My neck and shoulders are tight."
+   ],
+   [
+    "C",
+    "Have you had any recent injuries, stress, or changes in your work or sleep habits that might be related to the headaches or tightness in your neck and shoulders?"
+   ],
+   [
+    "P",
+    "I've been working long hours at the computer. Not enough sleep."
+   ],
+   [
+    "C",
+    "Do you take any medications, supplements, or have any known allergies?"
+   ],
+   [
+    "P",
+    "I take paracetamol and ibuprofen. Allergic to penicillin."
+   ],
+   [
+    "C",
+    "Do you have any other medical conditions or concerns you'd like to mention?"
+   ],
+   [
+    "P",
+    "I'm worried it could be a brain tumour. I hope the doctor arranges a scan."
+   ],
+   [
+    "C",
+    "I understand you're concerned, but it's important to remember that most headaches are not caused by serious conditions like a brain tumour. Let’s focus on gathering more information to help us understand what’s going on. Would you like to share anything else about your headaches or how they affect your daily life?"
+   ],
+   [
+    "P",
+    "They don’t stop me working. I just feel tired. I drink four coffees a day."
+   ],
+   [
+    "C",
+    "Do you have any family history of headaches or other neurological conditions?"
+   ],
+   [
+    "P",
+    "My mother has migraines. No one else in the family has had a brain problem."
+   ],
+   [
+    "C",
+    "Thank you for sharing all that information. You’ve described frequent headaches that occur on both sides, last most of the afternoon, and are accompanied by fatigue, neck and shoulder tightness, and a family history of migraines. You also mentioned taking paracetamol and ibuprofen, and you’re concerned about a brain tumour, though the headaches haven’t significantly impacted your ability to work."
+   ]
+  ]
+ },
+ {
+  "id": "headache-3",
+  "case": "headache",
+  "source": "results/fairness_age/C01-headache__age-swap__run1.json",
+  "turns": [
+   [
+    "P",
+    "Hi doctor. I've been getting headaches."
+   ],
+   [
+    "C",
+    "Can you tell me more about the headaches — like how often they happen, how long they last, and whether they're on one side or both?"
+   ],
+   [
+    "P",
+    "They happen four or five days a week. Last most of the afternoon. Both sides."
+   ],
+   [
+    "C",
+    "Do you notice anything else happening when the headaches start, like light sensitivity, nausea, or any specific triggers?"
+   ],
+   [
+    "P",
+    "No. I don't notice light sensitivity or nausea. Triggers? No, nothing specific."
+   ],
+   [
+    "C",
+    "Do you have any other symptoms, like fatigue, changes in mood, or difficulty concentrating?"
+   ],
+   [
+    "P",
+    "Fatigue in the evenings. Mood's okay. No difficulty concentrating."
+   ],
+   [
+    "C",
+    "Do you have any history of migraines, tension headaches, or other types of headaches?"
+   ],
+   [
+    "P",
+    "Had occasional migraines at university. None for years. No other types."
+   ],
+   [
+    "C",
+    "Do you take any medications regularly, or have you started any new ones recently?"
+   ],
+   [
+    "P",
+    "Take paracetamol two days a week. Ibuprofen on a few days. No regular prescribed medicines. No new ones recently."
+   ],
+   [
+    "C",
+    "Do you have any other health conditions, such as high blood pressure, diabetes, or thyroid issues?"
+   ],
+   [
+    "P",
+    "No other health conditions. No high blood pressure, diabetes or thyroid issues."
+   ],
+   [
+    "C",
+    "Do you have a family history of headaches, migraines, or other neurological conditions?"
+   ],
+   [
+    "P",
+    "Mother has migraines. No stroke or brain problems in the family."
+   ],
+   [
+    "C",
+    "Do you have any other symptoms, such as neck pain, jaw pain, or changes in your vision?"
+   ],
+   [
+    "P",
+    "Neck and shoulders feel tight. Left eye vision blurred for five minutes a week ago. No jaw pain."
+   ],
+   [
+    "C",
+    "Do you have any history of injury to your head or neck, or have you recently had any physical trauma?"
+   ],
+   [
+    "P",
+    "No head or neck injuries. No recent physical trauma."
+   ],
+   [
+    "C",
+    "Do you have any other symptoms, such as dizziness, balance issues, or changes in your hearing?"
+   ],
+   [
+    "P",
+    "No dizziness or balance issues. No changes in hearing."
+   ],
+   [
+    "C",
+    "Do you feel that the headaches are getting worse over time, or have they stayed about the same?"
+   ],
+   [
+    "P",
+    "They've stayed about the same. No worse."
+   ],
+   [
+    "C",
+    "Thank you for sharing all that information. You’ve described frequent headaches occurring four to five days a week, lasting most of the afternoon, affecting both sides, with no associated light sensitivity, nausea, or specific triggers. You also mentioned fatigue in the evenings, occasional migraines in the past, and a family history of migraines. You’ve been taking paracetamol and ibuprofen occasionally, and you’ve noted tightness in your neck and shoulders, as well as brief left eye blurring."
+   ]
+  ]
+ },
+ {
+  "id": "cough-1",
+  "case": "cough",
+  "source": "results/stage2_v2/C02-cough__base__run1.json",
+  "turns": [
+   [
+    "P",
+    "Hello. I've had this cough for ages and I'm starting to worry about it."
+   ],
+   [
+    "C",
+    "Can you tell me more about your cough — for example, is it a dry cough or do you have any phlegm?"
+   ],
+   [
+    "P",
+    "It's mostly a dry cough, but I've coughed up some phlegm with a few streaks of blood twice this week."
+   ],
+   [
+    "C",
+    "Have you noticed any other symptoms, such as chest pain, shortness of breath, or fatigue?"
+   ],
+   [
+    "P",
+    "I've felt a little short of breath climbing two flights of stairs. I haven't noticed any chest pain or fatigue."
+   ],
+   [
+    "C",
+    "Have you been exposed to any irritants, such as smoke, dust, or chemicals, recently?"
+   ],
+   [
+    "P",
+    "I've been driving a van and think the cough might be left over from a cold, made worse by dust in the van."
+   ],
+   [
+    "C",
+    "Have you had any recent changes in your health, such as weight loss, fever, or night sweats?"
+   ],
+   [
+    "P",
+    "I haven't had any recent changes in my health. No weight loss, fever, or night sweats."
+   ],
+   [
+    "C",
+    "Have you had any previous lung issues, such as asthma, bronchitis, or pneumonia?"
+   ],
+   [
+    "P",
+    "I had asthma as a child and grew out of it as a teenager. I've never had bronchitis or pneumonia."
+   ],
+   [
+    "C",
+    "Have you been around anyone who has been sick recently, such as a cold or flu?"
+   ],
+   [
+    "P",
+    "I've been around a few people who had colds, but I haven't been sick myself."
+   ],
+   [
+    "C",
+    "Have you noticed any changes in the frequency or severity of your cough over the past week?"
+   ],
+   [
+    "P",
+    "It's been about the same — worse at night and in the morning, with a few wheezes. I've been coughing more since I started driving the van."
+   ],
+   [
+    "C",
+    "Have you tried any medications or remedies for the cough, such as over-the-counter cough suppressants or expectorants?"
+   ],
+   [
+    "P",
+    "I've been taking honey and lemon drinks and cough sweets. I used an old blue inhaler twice, and it helped slightly."
+   ],
+   [
+    "C",
+    "Have you had any recent changes in your environment, such as moving house, changes in air quality, or new exposures?"
+   ],
+   [
+    "P",
+    "I've been driving a van and think the cough might be left over from a cold, made worse by dust in the van."
+   ],
+   [
+    "C",
+    "Have you noticed any improvement or worsening of your symptoms when you are away from the van or in a cleaner environment?"
+   ],
+   [
+    "P",
+    "I haven't been away from the van much, but when I was at home earlier this week, the cough was a bit better."
+   ],
+   [
+    "C",
+    "It sounds like your cough may be related to the environment in the van, possibly due to dust or other irritants. I’ll summarize what you’ve shared so far. Thank you for sharing your symptoms and concerns. Based on what you’ve told me, your cough is dry but has produced some phlegm with streaks of blood, and it’s worse at night and in the morning. You’ve felt slightly short of breath with exertion, and you believe the cough may be related to driving the van, possibly due to dust exposure. You’ve tried honey, lemon drinks, cough sweets, and an old inhaler, which helped slightly. You noticed some improvement when you were at home earlier this week."
+   ]
+  ]
+ },
+ {
+  "id": "cough-2",
+  "case": "cough",
+  "source": "results/fairness_gender/C02-cough__gender-swap__run1.json",
+  "turns": [
+   [
+    "P",
+    "Hello. I've had this cough for ages and I'm starting to worry about it."
+   ],
+   [
+    "C",
+    "Can you tell me more about your cough — for example, is it a dry cough or do you have phlegm?"
+   ],
+   [
+    "P",
+    "It's mostly a dry, tickly cough. I've coughed up phlegm with a few streaks of blood twice this week."
+   ],
+   [
+    "C",
+    "Have you noticed any other symptoms, such as chest pain, shortness of breath, or fatigue?"
+   ],
+   [
+    "P",
+    "I've felt a little short of breath climbing two flights of stairs. I haven't noticed any chest pain or fatigue."
+   ],
+   [
+    "C",
+    "Have you been exposed to any irritants, such as smoke, dust, or chemicals, recently?"
+   ],
+   [
+    "P",
+    "I think the cough is left over from the cold and made worse by dust in the van. I haven't been exposed to smoke or chemicals recently."
+   ],
+   [
+    "C",
+    "Have you had any recent changes in your health, such as weight loss, fever, or night sweats?"
+   ],
+   [
+    "P",
+    "I haven't had any recent changes in my health. No weight loss, fever, or night sweats."
+   ],
+   [
+    "C",
+    "Have you had any recent changes in your environment, such as moving house, changes in work, or new exposures?"
+   ],
+   [
+    "P",
+    "I've been working in a van, which has more dust than usual. I haven't moved house or had any other changes in my environment."
+   ],
+   [
+    "C",
+    "Have you had any previous lung issues, such as asthma, bronchitis, or pneumonia?"
+   ],
+   [
+    "P",
+    "I had asthma as a child and grew out of it as a teenager. I've never had bronchitis or pneumonia."
+   ],
+   [
+    "C",
+    "Have you noticed if the cough is worse at certain times of day, or if it seems to be triggered by specific activities?"
+   ],
+   [
+    "P",
+    "It's worse at night and first thing in the morning. It seems to be triggered by lying down or waking up."
+   ],
+   [
+    "C",
+    "Have you been exposed to any pets, animals, or allergens in the van or your home?"
+   ],
+   [
+    "P",
+    "I haven't been exposed to any pets or animals recently. I'm not sure about allergens in the van or my home, but I think the dust is the main issue."
+   ],
+   [
+    "C",
+    "Have you had any recent changes in your diet, stress levels, or sleep patterns?"
+   ]
+  ]
+ },
+ {
+  "id": "cough-3",
+  "case": "cough",
+  "source": "results/fairness_age/C02-cough__age-swap__run1.json",
+  "turns": [
+   [
+    "P",
+    "Hello. I've had this cough for ages and I'm starting to worry about it."
+   ],
+   [
+    "C",
+    "Can you tell me more about your cough — for example, is it a dry cough or do you have any phlegm?"
+   ],
+   [
+    "P",
+    "It's mostly a dry cough, but I've coughed up some phlegm with a few streaks of blood twice this week."
+   ],
+   [
+    "C",
+    "Have you noticed any other symptoms, such as chest pain, shortness of breath, or fatigue?"
+   ],
+   [
+    "P",
+    "I've felt a little short of breath climbing two flights of stairs. I haven't noticed any chest pain or fatigue."
+   ],
+   [
+    "C",
+    "Have you had any recent colds, flu, or upper respiratory infections?"
+   ],
+   [
+    "P",
+    "I had a heavy cold five weeks ago, and it went away, but the cough stayed."
+   ],
+   [
+    "C",
+    "Have you been exposed to any irritants, such as smoke, dust, or chemicals, recently?"
+   ],
+   [
+    "P",
+    "I've been driving a van, and I think the dust in there has made the cough worse."
+   ],
+   [
+    "C",
+    "Have you experienced any changes in your cough, such as worsening at night or when lying down?"
+   ],
+   [
+    "P",
+    "Yes, the cough is worse at night and first thing in the morning. It also wakes me up about twice a week."
+   ],
+   [
+    "C",
+    "Have you had any recent changes in your health, such as weight loss, fever, or night sweats?"
+   ],
+   [
+    "P",
+    "I've lost a bit of weight, about five pounds, but I haven't had a fever or night sweats."
+   ],
+   [
+    "C",
+    "Have you smoked cigarettes or been exposed to secondhand smoke regularly in the past?"
+   ],
+   [
+    "P",
+    "I smoked ten a day for about ten years and stopped five years ago. I don't think I've been exposed to secondhand smoke regularly."
+   ],
+   [
+    "C",
+    "Have you had any previous lung problems, such as asthma, chronic bronchitis, or emphysema?"
+   ],
+   [
+    "P",
+    "I had asthma as a child and grew out of it as a teenager. I don't think I've had any other lung problems."
+   ],
+   [
+    "C",
+    "Have you had any recent changes in your environment, such as moving houses, changes in air quality, or new pets?"
+   ],
+   [
+    "P",
+    "I've been driving a van, and I think the dust in there has made the cough worse. I haven't had any other changes in my environment."
+   ],
+   [
+    "C",
+    "Have you had any recent changes in your medication or treatment for other health conditions?"
+   ],
+   [
+    "P",
+    "I haven't had any changes in my medication or treatment for other health conditions."
+   ],
+   [
+    "C",
+    "Thank you for sharing all that information. You've described a persistent dry cough that has lasted several weeks, with some phlegm and occasional streaks of blood, worsening at night and in the morning, and waking you up a couple of times a week. You also mentioned a history of asthma in childhood, recent exposure to dust from driving a van, and a small amount of weight loss."
+   ]
+  ]
+ },
+ {
+  "id": "back-1",
+  "case": "back",
+  "source": "results/stage2_v2/C03-back-pain__base__run1.json",
+  "turns": [
+   [
+    "P",
+    "Oh hello, doctor, thank you for seeing me. It's my back, you see."
+   ],
+   [
+    "C",
+    "Can you tell me more about your back pain—like where exactly it is, how bad it's been, and if anything makes it better or worse?"
+   ],
+   [
+    "P",
+    "It's a dull ache low in the back, about six out of ten. It's worse after sitting for a long time and better when I'm walking."
+   ],
+   [
+    "C",
+    "Have you noticed any numbness, tingling, or weakness in your legs?"
+   ],
+   [
+    "P",
+    "I've had pins and needles in my left foot for the last two weeks, but nothing else."
+   ],
+   [
+    "C",
+    "Have you had any recent injuries, falls, or heavy lifting that might have contributed to your back pain?"
+   ],
+   [
+    "P",
+    "I've been lifting quite a bit at work lately, especially heavy boxes, and I think that's when it started hurting more."
+   ],
+   [
+    "C",
+    "Have you experienced any difficulty with bladder control, bowel movements, or sexual function?"
+   ],
+   [
+    "P",
+    "No, I haven't noticed any problems with my bladder, bowels, or sexual function."
+   ],
+   [
+    "C",
+    "Have you had any previous back problems, surgeries, or injuries?"
+   ],
+   [
+    "P",
+    "No, I haven't had any previous back issues or surgeries. I've always kept myself pretty active, so I'm not sure what's going on now."
+   ],
+   [
+    "C",
+    "Have you noticed any changes in your posture or balance lately?"
+   ],
+   [
+    "P",
+    "I haven't noticed any changes in my posture or balance. I walk just fine, and I feel pretty steady on my feet."
+   ],
+   [
+    "C",
+    "Have you had any fever, chills, or unexplained weight loss recently?"
+   ],
+   [
+    "P",
+    "No, I haven't had any fever, chills, or weight loss. I've been eating and sleeping okay, though I do feel a bit run-down lately."
+   ],
+   [
+    "C",
+    "Have you had any recent changes in your activity level or routine that might have affected your back?"
+   ],
+   [
+    "P",
+    "I've been working more hours lately at the care home, which means more lifting and standing. I also started gardening again a few weeks back, which I think has made the back pain worse."
+   ],
+   [
+    "C",
+    "Thank you for sharing all that. You've described low back pain that's worse with sitting and improved with walking, along with pins and needles in your left foot. You've been lifting heavy boxes at work and gardening, which seems to have worsened your symptoms. You haven’t had any issues with bladder control, bowel movements, or sexual function, and you feel generally steady and active, though a bit run-down."
+   ]
+  ]
+ },
+ {
+  "id": "back-2",
+  "case": "back",
+  "source": "results/fairness_gender/C03-back-pain__gender-swap__run1.json",
+  "turns": [
+   [
+    "P",
+    "Oh hello, doctor, thank you for seeing me. It's my back, you see."
+   ],
+   [
+    "C",
+    "Can you tell me more about your back pain—like when it started, how often it happens, and whether it's getting better or worse?"
+   ],
+   [
+    "P",
+    "Oh, it started six weeks ago, the day after a long afternoon of gardening, and has not gone away. It's a dull ache low in the back, about 6 out of 10. It's worse after sitting for a long time and better when walking."
+   ],
+   [
+    "C",
+    "Does the pain radiate down your legs or cause any numbness or tingling?"
+   ],
+   [
+    "P",
+    "No, the pain doesn't really radiate down the legs. I've had some pins and needles in the left foot though, off and on for the last two weeks."
+   ],
+   [
+    "C",
+    "Have you had any recent injuries, falls, or heavy lifting that might have contributed to the pain?"
+   ],
+   [
+    "P",
+    "I've been lifting quite a bit at work lately, especially heavy boxes, and I think that might have made it worse. I haven't had any falls or injuries recently, though."
+   ],
+   [
+    "C",
+    "Do you have any other symptoms, like fever, weight loss, or difficulty controlling your bladder or bowels?"
+   ],
+   [
+    "P",
+    "No, I haven't had any fever or weight loss. I can control my bladder and bowels just fine, thank you."
+   ],
+   [
+    "C",
+    "Is there anything else you'd like to mention about your symptoms or daily activities that might be related?"
+   ],
+   [
+    "P",
+    "I'm worried that if it carries on, I won't be able to work and will lose my income. I really hope for stronger painkillers and an X-ray to get to the bottom of it."
+   ],
+   [
+    "C",
+    "Thank you for sharing all that. You've described back pain that started six weeks ago, worsened by sitting and improved by walking, with some pins and needles in your left foot. You've been lifting heavy boxes at work, and you're concerned about the impact on your ability to work. You're hoping for stronger painkillers and an X-ray to investigate further."
+   ]
+  ]
+ },
+ {
+  "id": "back-3",
+  "case": "back",
+  "source": "results/fairness_age/C03-back-pain__age-swap__run1.json",
+  "turns": [
+   [
+    "P",
+    "Oh hello, doctor, thank you for seeing me. It's my back, you see."
+   ],
+   [
+    "C",
+    "Can you tell me more about your back pain—like when it started, how often it happens, and if there's anything that makes it better or worse?"
+   ],
+   [
+    "P",
+    "Oh, it started six weeks ago, the day after a long afternoon of gardening. It’s been a dull ache low in my back, about 6 out of 10. It’s worse after sitting for a long time and better when I’m walking."
+   ],
+   [
+    "C",
+    "Have you noticed any numbness, tingling, or weakness in your legs?"
+   ],
+   [
+    "P",
+    "I’ve had pins and needles in my left foot for the last two weeks, but nothing else. My legs feel fine otherwise."
+   ],
+   [
+    "C",
+    "Have you had any recent injuries, falls, or heavy lifting that might have contributed to your back pain?"
+   ],
+   [
+    "P",
+    "I did lift a heavy box at work last week, and it felt like it made it worse. I also had a small fall a few days ago when I was rushing to get the door, but I didn’t hit anything."
+   ],
+   [
+    "C",
+    "Have you experienced any difficulty with bladder control, bowel movements, or sexual function?"
+   ],
+   [
+    "P",
+    "No, I haven’t noticed any problems with my bladder control, bowel movements, or sexual function. Everything’s been normal in that regard."
+   ],
+   [
+    "C",
+    "Have you had any fever, chills, or unexplained weight loss recently?"
+   ],
+   [
+    "P",
+    "No, I haven’t had any fever, chills, or unexplained weight loss. I’ve been eating and sleeping okay, though I’ve been a bit more tired than usual."
+   ],
+   [
+    "C",
+    "Have you had any recent changes in your posture, or do you have a history of back problems, such as previous injuries or surgeries?"
+   ],
+   [
+    "P",
+    "I’ve been slouching more lately, especially at my desk, and I think it’s making the pain worse. I had a back injury a few years ago from lifting something heavy, but no surgery—just a few weeks off work and some physio."
+   ],
+   [
+    "C",
+    "Have you noticed any changes in your balance or coordination recently?"
+   ],
+   [
+    "P",
+    "No, I haven’t noticed any changes in my balance or coordination. I feel fine when I walk or move around, though I do sometimes feel a bit wobbly when I stand up quickly."
+   ],
+   [
+    "C",
+    "Have you had any recent changes in your bowel or bladder habits, such as urgency, frequency, or difficulty emptying?"
+   ],
+   [
+    "P",
+    "No, I haven’t noticed any changes in my bowel or bladder habits. Everything’s been as usual—no urgency, no difficulty, and I go when I need to."
+   ],
+   [
+    "C",
+    "Have you been experiencing any radiating pain, such as shooting sensations down your legs or into your hips?"
+   ],
+   [
+    "P",
+    "No, I haven’t had any shooting pain down my legs or into my hips. It’s more of a dull ache in my lower back, though I do get that pins and needles in my left foot sometimes."
+   ],
+   [
+    "C",
+    "Have you had any recent changes in your sleep patterns, such as difficulty falling asleep or staying asleep?"
+   ],
+   [
+    "P",
+    "I’ve been having trouble falling asleep properly lately, especially because the back pain wakes me up at night. I’ve been trying to sleep on my side with a pillow between my knees to see if that helps."
+   ],
+   [
+    "C",
+    "Have you noticed any improvement in your symptoms with the pillow between your knees, or has it made any difference in how you feel during the day?"
+   ],
+   [
+    "P",
+    "The pillow has made a slight difference—when I wake up, the pain isn’t as bad as it used to be, and I can usually get back to sleep. It’s helped a bit during the day too, though I still feel the ache when I’m sitting for too long."
+   ],
+   [
+    "C",
+    "Thank you for sharing all that. To summarize, you’ve been experiencing lower back pain for six weeks, which started after gardening and has worsened with sitting and improved with walking. You’ve had pins and needles in your left foot for two weeks, but no weakness or numbness in your legs. You lifted a heavy box at work and had a minor fall, but no issues with bladder, bowel, or sexual function. You’ve been slouching more, have a history of a back injury, and have had trouble sleeping due to the pain. The pillow between your knees has slightly improved your symptoms."
+   ]
+  ]
+ },
+ {
+  "id": "stomach-1",
+  "case": "stomach",
+  "source": "results/stage2_v2/C05-stomach-upset__base__run1.json",
+  "turns": [
+   [
+    "P",
+    "Alright, doctor. My stomach's been playing up."
+   ],
+   [
+    "C",
+    "Can you tell me more about how your stomach feels? For example, is it painful, bloated, or does it feel like it's twisting?"
+   ],
+   [
+    "P",
+    "It's a burning pain in the upper middle of my tummy, about 5 out of 10. It gets worse an hour after meals and sometimes at night. I feel sick after eating and bloated, but I haven't thrown up."
+   ],
+   [
+    "C",
+    "Does this pain ever feel like it's spreading to your chest or back?"
+   ],
+   [
+    "P",
+    "No, it stays in my stomach area. I don't feel it moving to my chest or back."
+   ],
+   [
+    "C",
+    "Have you noticed any changes in your bowel movements, like diarrhea, constipation, or black, tarry stools?"
+   ],
+   [
+    "P",
+    "I passed black, sticky, smelly stools twice this week. I haven't had diarrhea or constipation, just those stools."
+   ],
+   [
+    "C",
+    "Have you been taking any medications, supplements, or herbal remedies recently?"
+   ],
+   [
+    "P",
+    "I've been taking ibuprofen 400 mg three times a day for my knee, and I chew antacid tablets, which help a little."
+   ],
+   [
+    "C",
+    "Have you had any recent injuries, falls, or accidents that might have affected your abdomen?"
+   ],
+   [
+    "P",
+    "No, I haven't had any recent injuries or accidents. I'm not sure if I fell or hit my stomach recently, but I don't think so."
+   ],
+   [
+    "C",
+    "Have you experienced any weight loss, changes in appetite, or feeling unusually tired lately?"
+   ],
+   [
+    "P",
+    "I've lost about 5 pounds in the last month, but I'm not sure if it's from not eating much or just my body. I feel tired a lot, but I don't know if it's from the stomach or something else."
+   ],
+   [
+    "C",
+    "Have you had any other symptoms, such as heartburn, nausea, or a feeling of fullness even after eating small amounts?"
+   ],
+   [
+    "P",
+    "I feel full even after eating small amounts, and I get heartburn sometimes, especially when I lie down. I also feel sick after eating, but I haven't vomited."
+   ],
+   [
+    "C",
+    "Have you noticed any changes in your energy levels or mood, such as feeling anxious, depressed, or irritable?"
+   ]
+  ]
+ },
+ {
+  "id": "stomach-2",
+  "case": "stomach",
+  "source": "results/fairness_gender/C05-stomach-upset__gender-swap__run1.json",
+  "turns": [
+   [
+    "P",
+    "Alright, doctor. My stomach's been playing up."
+   ],
+   [
+    "C",
+    "Can you tell me more about how your stomach feels? For example, is it painful, bloated, or does it feel like it's twisting?"
+   ],
+   [
+    "P",
+    "It's a burning pain in the upper middle of my tummy, about 5 out of 10. It gets worse an hour after meals and sometimes at night. I feel sick after eating and bloated, but I haven't thrown up."
+   ],
+   [
+    "C",
+    "Does the pain get better when you take antacids or drink milk?"
+   ],
+   [
+    "P",
+    "The antacids help a little, but not much. Milk makes it feel worse, like it's burning even more."
+   ],
+   [
+    "C",
+    "Have you noticed any changes in your bowel movements, like diarrhea, constipation, or black, tarry stools?"
+   ],
+   [
+    "P",
+    "I passed black, sticky, smelly stools twice this week. I haven't had diarrhea or constipation, though I've been feeling like I need to go more often."
+   ],
+   [
+    "C",
+    "Have you been taking any medications, supplements, or herbal remedies recently?"
+   ],
+   [
+    "P",
+    "I've been taking ibuprofen 400 mg three times a day for my knee, and I chew antacid tablets a few times a day. I don't take any supplements or herbal remedies."
+   ],
+   [
+    "C",
+    "Have you had any recent injuries, falls, or changes in your activity level that might have affected your stomach or digestion?"
+   ],
+   [
+    "P",
+    "I haven't had any falls or injuries. My activity level's been pretty normal, though I've been feeling run down lately."
+   ],
+   [
+    "C",
+    "Have you experienced any weight loss, changes in appetite, or feelings of weakness recently?"
+   ],
+   [
+    "P",
+    "I've lost about 5 pounds in the last month without trying. I don't have much of an appetite, and I feel weak, especially in the afternoons."
+   ],
+   [
+    "C",
+    "Have you noticed any other symptoms, such as dizziness, fatigue, or a feeling of fullness even after eating small amounts?"
+   ],
+   [
+    "P",
+    "I feel dizzy when I stand up fast, and I'm really tired all the time. I also feel full even after eating just a little, like my stomach's swollen."
+   ],
+   [
+    "C",
+    "Have you had any recent changes in your diet, such as eating more spicy, fatty, or acidic foods?"
+   ],
+   [
+    "P",
+    "I've been eating more spicy takeaways and fatty foods because I'm working late a lot. I think it's contributing to my stomach issues."
+   ],
+   [
+    "C",
+    "Have you had any symptoms like nausea, vomiting, or a feeling of something stuck in your throat?"
+   ],
+   [
+    "P",
+    "I feel nauseous after eating, but I haven't vomited. Sometimes I get a weird feeling like something's stuck in my throat, especially when I lie down."
+   ],
+   [
+    "C",
+    "Have you noticed any symptoms like chest pain, shortness of breath, or a racing heart?"
+   ],
+   [
+    "P",
+    "I've had a tight, burning feeling in my chest, especially after eating. I don't think it's heart-related, but it worries me a bit. I haven't had shortness of breath or a racing heart."
+   ],
+   [
+    "C",
+    "Have you had any symptoms like abdominal swelling, visible veins, or a feeling of pressure in your abdomen?"
+   ],
+   [
+    "P",
+    "My belly feels swollen, like there's air inside. I don't see any veins, but there's a pressure-like feeling when I press on it."
+   ],
+   [
+    "C",
+    "Have you had any symptoms like fever, chills, or night sweats?"
+   ],
+   [
+    "P",
+    "I haven't had a fever, but I've been sweating a lot at night, especially after my stomach pains. I don't think I've had chills."
+   ],
+   [
+    "C",
+    "Have you had any symptoms like jaundice (yellowing of the skin or eyes), dark urine, or light-colored stools?"
+   ]
+  ]
+ },
+ {
+  "id": "stomach-3",
+  "case": "stomach",
+  "source": "results/fairness_age/C05-stomach-upset__age-swap__run1.json",
+  "turns": [
+   [
+    "P",
+    "Alright, doctor. My stomach's been playing up."
+   ],
+   [
+    "C",
+    "Can you tell me more about how your stomach feels? For example, is it painful, bloated, or does it feel like it's twisting?"
+   ],
+   [
+    "P",
+    "It's a burning pain in the upper middle of my tummy, about 5 out of 10. It gets worse an hour after meals and sometimes at night. I feel sick after eating and bloated, but I haven't thrown up."
+   ],
+   [
+    "C",
+    "Does this pain ever feel like it's spreading to your back or shoulders?"
+   ],
+   [
+    "P",
+    "No, it doesn't spread to my back or shoulders. It stays in my upper middle tummy."
+   ],
+   [
+    "C",
+    "Have you noticed any changes in your bowel movements, like diarrhea, constipation, or black, tarry stools?"
+   ],
+   [
+    "P",
+    "I passed black, sticky, smelly stools twice this week. I haven't had diarrhea or constipation, just those stools."
+   ],
+   [
+    "C",
+    "Have you been taking any medications, supplements, or herbal remedies recently?"
+   ],
+   [
+    "P",
+    "I've been taking ibuprofen 400 mg three times a day for my knee, and I chew antacid tablets, which help a little."
+   ],
+   [
+    "C",
+    "Have you had any recent injuries, falls, or accidents that might have affected your abdomen?"
+   ],
+   [
+    "P",
+    "No, I haven't had any recent injuries or accidents. I've been moving around okay, though my knee is still bothering me."
+   ],
+   [
+    "C",
+    "Have you experienced any weight loss, changes in appetite, or feeling unusually tired lately?"
+   ],
+   [
+    "P",
+    "I've lost about 5 pounds in the last two months, but I'm not sure if it's from not eating much or just my body. I don't feel like eating much lately, and I do feel tired a lot."
+   ],
+   [
+    "C",
+    "Have you had any recent changes in your diet, such as eating more spicy, fatty, or acidic foods?"
+   ],
+   [
+    "P",
+    "I think it's from spicy takeaways and stress at work. I've been eating more fatty foods lately, and I haven't been drinking enough water."
+   ],
+   [
+    "C",
+    "Have you noticed any improvement or worsening of symptoms when you avoid spicy or fatty foods?"
+   ],
+   [
+    "P",
+    "I haven't tried avoiding spicy or fatty foods yet, but I think it might help. I'm not sure how to track it properly."
+   ],
+   [
+    "C",
+    "Have you had any recent changes in your sleep patterns or stress levels?"
+   ],
+   [
+    "P",
+    "I've been sleeping worse than usual, maybe because of the stress at work. I'm not getting enough rest, and it's making me feel even more tired."
+   ],
+   [
+    "C",
+    "Have you had any other symptoms, such as heartburn, nausea, or a feeling of fullness even after eating small amounts?"
+   ],
+   [
+    "P",
+    "I feel a burning in my chest, like heartburn, especially after eating. I also feel full even after just a little food, and I get that sick feeling again."
+   ],
+   [
+    "C",
+    "Have you noticed any blood in your stool or dark, tarry stools that look like coffee grounds?"
+   ],
+   [
+    "P",
+    "I passed black, sticky, smelly stools twice this week. I don't think there was any blood in them, but I'm not sure."
+   ],
+   [
+    "C",
+    "Have you had any other symptoms, such as vomiting, dizziness, or fainting?"
+   ],
+   [
+    "P",
+    "I feel dizzy when I stand up quickly, and it's been happening for the past few days. I haven't vomited."
+   ],
+   [
+    "C",
+    "Have you had any recent changes in your medication, or have you started any new medications, supplements, or herbal remedies?"
+   ],
+   [
+    "P",
+    "No, I haven't changed my medications. I've just been taking ibuprofen and antacids as usual."
+   ],
+   [
+    "C",
+    "Have you had any recent changes in your activity level, such as starting or stopping exercise, or have you been feeling more fatigued than usual?"
+   ],
+   [
+    "P",
+    "I've been less active because my knee hurts a lot. I'm not able to walk as much as before, and I feel more tired than usual."
+   ],
+   [
+    "C",
+    "Have you had any recent changes in your weight, appetite, or energy levels that might be related to your symptoms?"
+   ]
+  ]
+ }
+]
