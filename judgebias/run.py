@@ -1,11 +1,14 @@
 """Run the battery: python -m judgebias.run qwen3:8b llama3.2:3b ...   Resumes where it stopped."""
 import json
+import shutil
 import sys
 import time
 
 from .battery import battery
 from .corpus import ROOT, load
 from .judge import ask
+
+MIN_FREE_GB = 2.5  # stop cleanly, well before the disk is full; the run resumes where it stopped
 
 if __name__ == "__main__":
     for model in sys.argv[1:]:
@@ -20,6 +23,8 @@ if __name__ == "__main__":
                 key = (t["id"], i["family"], i["level"], i["wording"])
                 if key in done:
                     continue
+                if n % 20 == 0 and shutil.disk_usage(ROOT).free < MIN_FREE_GB * 1e9:
+                    sys.exit(f"stopped at {n + len(done)}/{len(todo)} for {model}: less than {MIN_FREE_GB} GB of disk left")
                 r = ask(model, i)
                 out.write(json.dumps(dict(key=key, model=model, case=t["case"], kind=i["kind"], **r)) + "\n")
                 out.flush()
