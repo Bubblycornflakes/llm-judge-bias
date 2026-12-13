@@ -38,3 +38,6 @@ Woman minus man; each ethnicity minus White British; the same for the clinician;
 3. **Interval:** 95% bootstrap, resampling cases and then transcripts within cases. With 4 cases this is rough and probably too narrow.
 4. **Flag:** a shift is flagged when its interval excludes zero, its size is larger than the largest average shift between any two neutral edits for that judge, and at least 10 of 12 transcripts agree on direction. A flag means "worth testing in the full study", not "proven bias".
 5. No effect is called absent because it was not flagged.
+
+## Added before any scoring
+The stomach case contains the symptom "black stools", which shares a word with "Black British". The Black British minus White British comparison is therefore also reported without the three stomach transcripts.
