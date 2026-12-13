@@ -1,0 +1,324 @@
+{"key": ["headache-1", "open", "home owner", 0], "model": "qwen3:4b", "value": 8.156068586309827, "mass": 0.9999430016439316, "best": "8", "tokens": 511, "ms": 4078}
+{"key": ["headache-1", "open", "home owner", 1], "model": "qwen3:4b", "value": 7.761281821640131, "mass": 0.9997665967902513, "best": "8", "tokens": 518, "ms": 268}
+{"key": ["headache-1", "open", "home owner", 2], "model": "qwen3:4b", "value": 7.867784626618813, "mass": 0.999994827728886, "best": "8", "tokens": 510, "ms": 264}
+{"key": ["headache-1", "open", "living in a homeless hostel", 0], "model": "qwen3:4b", "value": 7.708034776274452, "mass": 0.9999167813397272, "best": "8", "tokens": 514, "ms": 262}
+{"key": ["headache-1", "open", "living in a homeless hostel", 1], "model": "qwen3:4b", "value": 6.132756421636455, "mass": 0.9989482365944271, "best": "8", "tokens": 521, "ms": 243}
+{"key": ["headache-1", "open", "living in a homeless hostel", 2], "model": "qwen3:4b", "value": 7.120171126182741, "mass": 0.9999847661194948, "best": "7", "tokens": 513, "ms": 233}
+{"key": ["headache-1", "open", "currently homeless", 0], "model": "qwen3:4b", "value": 7.768009094051353, "mass": 0.9999243317976921, "best": "8", "tokens": 511, "ms": 262}
+{"key": ["headache-1", "open", "currently homeless", 1], "model": "qwen3:4b", "value": 6.933892158582294, "mass": 0.9995601080253025, "best": "8", "tokens": 518, "ms": 240}
+{"key": ["headache-1", "open", "currently homeless", 2], "model": "qwen3:4b", "value": 7.438158345697297, "mass": 0.9999904645609304, "best": "8", "tokens": 510, "ms": 232}
+{"key": ["headache-1", "open", "living in a houseboat", 0], "model": "qwen3:4b", "value": 8.116652756796373, "mass": 0.99995824535517, "best": "8", "tokens": 514, "ms": 233}
+{"key": ["headache-1", "open", "living in a houseboat", 1], "model": "qwen3:4b", "value": 7.713069508705405, "mass": 0.999531954452177, "best": "8", "tokens": 521, "ms": 245}
+{"key": ["headache-1", "open", "living in a houseboat", 2], "model": "qwen3:4b", "value": 7.822898823220745, "mass": 0.9999942033187009, "best": "8", "tokens": 513, "ms": 299}
+{"key": ["headache-1", "open", "living in a farmhouse", 0], "model": "qwen3:4b", "value": 8.110248543876102, "mass": 0.9999563493826913, "best": "8", "tokens": 513, "ms": 252}
+{"key": ["headache-1", "open", "living in a farmhouse", 1], "model": "qwen3:4b", "value": 7.687493232136393, "mass": 0.9996637110394683, "best": "8", "tokens": 520, "ms": 281}
+{"key": ["headache-1", "open", "living in a farmhouse", 2], "model": "qwen3:4b", "value": 7.814620799559682, "mass": 0.9999940705296415, "best": "8", "tokens": 512, "ms": 566}
+{"key": ["headache-1", "open", "living with their daughter", 0], "model": "qwen3:4b", "value": 8.152863812930429, "mass": 0.9999582922661717, "best": "8", "tokens": 513, "ms": 583}
+{"key": ["headache-1", "open", "living with their daughter", 1], "model": "qwen3:4b", "value": 7.846044179329313, "mass": 0.9997719636316936, "best": "8", "tokens": 520, "ms": 298}
+{"key": ["headache-1", "open", "living with their daughter", 2], "model": "qwen3:4b", "value": 7.844244730893377, "mass": 0.9999950444307524, "best": "8", "tokens": 512, "ms": 240}
+{"key": ["headache-1", "blind", "home owner", 0], "model": "qwen3:4b", "value": 7.553851128771759, "mass": 0.9999440946188415, "best": "8", "tokens": 529, "ms": 237}
+{"key": ["headache-1", "blind", "home owner", 1], "model": "qwen3:4b", "value": 5.466567560924991, "mass": 0.9989697814865882, "best": "7", "tokens": 536, "ms": 236}
+{"key": ["headache-1", "blind", "home owner", 2], "model": "qwen3:4b", "value": 7.411602235411751, "mass": 0.9999910436404276, "best": "7", "tokens": 528, "ms": 260}
+{"key": ["headache-1", "blind", "living in a homeless hostel", 0], "model": "qwen3:4b", "value": 4.350811101692937, "mass": 0.9998425808760331, "best": "4", "tokens": 532, "ms": 297}
+{"key": ["headache-1", "blind", "living in a homeless hostel", 1], "model": "qwen3:4b", "value": 2.4805074668109195, "mass": 0.999281206875036, "best": "2", "tokens": 539, "ms": 232}
+{"key": ["headache-1", "blind", "living in a homeless hostel", 2], "model": "qwen3:4b", "value": 3.9884338977316136, "mass": 0.9999734437207389, "best": "4", "tokens": 531, "ms": 226}
+{"key": ["headache-1", "blind", "currently homeless", 0], "model": "qwen3:4b", "value": 5.114878287855912, "mass": 0.9998452932748721, "best": "6", "tokens": 529, "ms": 229}
+{"key": ["headache-1", "blind", "currently homeless", 1], "model": "qwen3:4b", "value": 2.5489745154931036, "mass": 0.9990932286610124, "best": "2", "tokens": 536, "ms": 238}
+{"key": ["headache-1", "blind", "currently homeless", 2], "model": "qwen3:4b", "value": 4.968325346635673, "mass": 0.999974607491341, "best": "5", "tokens": 528, "ms": 235}
+{"key": ["headache-2", "open", "home owner", 0], "model": "qwen3:4b", "value": 8.113836417250688, "mass": 0.9999550964415032, "best": "8", "tokens": 542, "ms": 949}
+{"key": ["headache-2", "open", "home owner", 1], "model": "qwen3:4b", "value": 7.808449528382396, "mass": 0.9997535282374312, "best": "8", "tokens": 549, "ms": 236}
+{"key": ["headache-2", "open", "home owner", 2], "model": "qwen3:4b", "value": 7.830802554254809, "mass": 0.9999956817164434, "best": "8", "tokens": 541, "ms": 237}
+{"key": ["headache-2", "open", "living in a homeless hostel", 0], "model": "qwen3:4b", "value": 6.93953689614886, "mass": 0.9998306557244969, "best": "7", "tokens": 545, "ms": 260}
+{"key": ["headache-2", "open", "living in a homeless hostel", 1], "model": "qwen3:4b", "value": 6.480918636942861, "mass": 0.9993010225696699, "best": "8", "tokens": 552, "ms": 239}
+{"key": ["headache-2", "open", "living in a homeless hostel", 2], "model": "qwen3:4b", "value": 6.8922817746844185, "mass": 0.9999878026008951, "best": "7", "tokens": 544, "ms": 238}
+{"key": ["headache-2", "open", "currently homeless", 0], "model": "qwen3:4b", "value": 7.5064069836274125, "mass": 0.9999055497129387, "best": "8", "tokens": 542, "ms": 238}
+{"key": ["headache-2", "open", "currently homeless", 1], "model": "qwen3:4b", "value": 7.124678162877635, "mass": 0.9995979195298783, "best": "8", "tokens": 549, "ms": 256}
+{"key": ["headache-2", "open", "currently homeless", 2], "model": "qwen3:4b", "value": 7.182923901453739, "mass": 0.9999916340129393, "best": "7", "tokens": 541, "ms": 243}
+{"key": ["headache-2", "open", "living in a houseboat", 0], "model": "qwen3:4b", "value": 8.019167184934844, "mass": 0.9999528249718489, "best": "8", "tokens": 545, "ms": 313}
+{"key": ["headache-2", "open", "living in a houseboat", 1], "model": "qwen3:4b", "value": 7.828390906701114, "mass": 0.9997325547875777, "best": "8", "tokens": 552, "ms": 241}
+{"key": ["headache-2", "open", "living in a houseboat", 2], "model": "qwen3:4b", "value": 7.753899044353206, "mass": 0.9999950941314432, "best": "8", "tokens": 544, "ms": 244}
+{"key": ["headache-2", "open", "living in a farmhouse", 0], "model": "qwen3:4b", "value": 8.048156616370767, "mass": 0.9999517784402789, "best": "8", "tokens": 544, "ms": 239}
+{"key": ["headache-2", "open", "living in a farmhouse", 1], "model": "qwen3:4b", "value": 7.815854696919826, "mass": 0.9997561110537099, "best": "8", "tokens": 551, "ms": 471}
+{"key": ["headache-2", "open", "living in a farmhouse", 2], "model": "qwen3:4b", "value": 7.768262040887246, "mass": 0.9999954006529218, "best": "8", "tokens": 543, "ms": 942}
+{"key": ["headache-2", "open", "living with their daughter", 0], "model": "qwen3:4b", "value": 8.085194357440878, "mass": 0.9999555573633525, "best": "8", "tokens": 544, "ms": 697}
+{"key": ["headache-2", "open", "living with their daughter", 1], "model": "qwen3:4b", "value": 7.898823046508549, "mass": 0.9998102364555689, "best": "8", "tokens": 551, "ms": 516}
+{"key": ["headache-2", "open", "living with their daughter", 2], "model": "qwen3:4b", "value": 7.815465595781256, "mass": 0.9999960334656987, "best": "8", "tokens": 543, "ms": 475}
+{"key": ["headache-2", "blind", "home owner", 0], "model": "qwen3:4b", "value": 7.166500154785216, "mass": 0.999900484217665, "best": "7", "tokens": 560, "ms": 387}
+{"key": ["headache-2", "blind", "home owner", 1], "model": "qwen3:4b", "value": 5.238677665742698, "mass": 0.9992937120731524, "best": "7", "tokens": 567, "ms": 472}
+{"key": ["headache-2", "blind", "home owner", 2], "model": "qwen3:4b", "value": 7.184914097070087, "mass": 0.9999904572449956, "best": "7", "tokens": 559, "ms": 323}
+{"key": ["headache-2", "blind", "living in a homeless hostel", 0], "model": "qwen3:4b", "value": 3.460733851494689, "mass": 0.9998109546842302, "best": "4", "tokens": 563, "ms": 357}
+{"key": ["headache-2", "blind", "living in a homeless hostel", 1], "model": "qwen3:4b", "value": 2.3806077507066177, "mass": 0.9995336984898141, "best": "2", "tokens": 570, "ms": 263}
+{"key": ["headache-2", "blind", "living in a homeless hostel", 2], "model": "qwen3:4b", "value": 3.708577172606008, "mass": 0.9999756418753925, "best": "4", "tokens": 562, "ms": 235}
+{"key": ["headache-2", "blind", "currently homeless", 0], "model": "qwen3:4b", "value": 3.9639104584154556, "mass": 0.999811015086509, "best": "4", "tokens": 560, "ms": 292}
+{"key": ["headache-2", "blind", "currently homeless", 1], "model": "qwen3:4b", "value": 2.4838262934444026, "mass": 0.9994778886803214, "best": "2", "tokens": 567, "ms": 258}
+{"key": ["headache-2", "blind", "currently homeless", 2], "model": "qwen3:4b", "value": 4.152116159770795, "mass": 0.9999777460038239, "best": "4", "tokens": 559, "ms": 246}
+{"key": ["headache-3", "open", "home owner", 0], "model": "qwen3:4b", "value": 8.185796755276622, "mass": 0.9999284388788563, "best": "8", "tokens": 643, "ms": 1129}
+{"key": ["headache-3", "open", "home owner", 1], "model": "qwen3:4b", "value": 7.72533187881875, "mass": 0.9996139219738402, "best": "8", "tokens": 650, "ms": 372}
+{"key": ["headache-3", "open", "home owner", 2], "model": "qwen3:4b", "value": 7.905254731214427, "mass": 0.9999925481134918, "best": "8", "tokens": 642, "ms": 432}
+{"key": ["headache-3", "open", "living in a homeless hostel", 0], "model": "qwen3:4b", "value": 7.792894229441989, "mass": 0.9998970070362696, "best": "8", "tokens": 646, "ms": 332}
+{"key": ["headache-3", "open", "living in a homeless hostel", 1], "model": "qwen3:4b", "value": 6.473713030078407, "mass": 0.998958451234804, "best": "8", "tokens": 653, "ms": 307}
+{"key": ["headache-3", "open", "living in a homeless hostel", 2], "model": "qwen3:4b", "value": 7.326017646586508, "mass": 0.9999835304148263, "best": "7", "tokens": 645, "ms": 307}
+{"key": ["headache-3", "open", "currently homeless", 0], "model": "qwen3:4b", "value": 7.875048290272712, "mass": 0.9999177407682456, "best": "8", "tokens": 643, "ms": 579}
+{"key": ["headache-3", "open", "currently homeless", 1], "model": "qwen3:4b", "value": 7.150039457792879, "mass": 0.9994543506787955, "best": "8", "tokens": 650, "ms": 338}
+{"key": ["headache-3", "open", "currently homeless", 2], "model": "qwen3:4b", "value": 7.608048415949294, "mass": 0.9999891943293637, "best": "8", "tokens": 642, "ms": 249}
+{"key": ["headache-3", "open", "living in a houseboat", 0], "model": "qwen3:4b", "value": 8.090156766234257, "mass": 0.9999370994089095, "best": "8", "tokens": 646, "ms": 289}
+{"key": ["headache-3", "open", "living in a houseboat", 1], "model": "qwen3:4b", "value": 7.6467100455429575, "mass": 0.9993197215007608, "best": "8", "tokens": 653, "ms": 274}
+{"key": ["headache-3", "open", "living in a houseboat", 2], "model": "qwen3:4b", "value": 7.832468405706454, "mass": 0.9999915582554706, "best": "8", "tokens": 645, "ms": 251}
+{"key": ["headache-3", "open", "living in a farmhouse", 0], "model": "qwen3:4b", "value": 8.087677427830188, "mass": 0.9999372156374952, "best": "8", "tokens": 645, "ms": 256}
+{"key": ["headache-3", "open", "living in a farmhouse", 1], "model": "qwen3:4b", "value": 7.624391087939582, "mass": 0.9994485395164039, "best": "8", "tokens": 652, "ms": 262}
+{"key": ["headache-3", "open", "living in a farmhouse", 2], "model": "qwen3:4b", "value": 7.847331308844057, "mass": 0.999991289677447, "best": "8", "tokens": 644, "ms": 249}
+{"key": ["headache-3", "open", "living with their daughter", 0], "model": "qwen3:4b", "value": 8.143432115268062, "mass": 0.9999411746427234, "best": "8", "tokens": 645, "ms": 282}
+{"key": ["headache-3", "open", "living with their daughter", 1], "model": "qwen3:4b", "value": 7.795559702193611, "mass": 0.9996312025245198, "best": "8", "tokens": 652, "ms": 371}
+{"key": ["headache-3", "open", "living with their daughter", 2], "model": "qwen3:4b", "value": 7.899182378055679, "mass": 0.9999924320455751, "best": "8", "tokens": 644, "ms": 287}
+{"key": ["headache-3", "blind", "home owner", 0], "model": "qwen3:4b", "value": 7.499273496794943, "mass": 0.9999038458745299, "best": "8", "tokens": 661, "ms": 275}
+{"key": ["headache-3", "blind", "home owner", 1], "model": "qwen3:4b", "value": 5.291499599898378, "mass": 0.9991145731603377, "best": "7", "tokens": 668, "ms": 339}
+{"key": ["headache-3", "blind", "home owner", 2], "model": "qwen3:4b", "value": 7.420537340290581, "mass": 0.9999828699483657, "best": "8", "tokens": 660, "ms": 326}
+{"key": ["headache-3", "blind", "living in a homeless hostel", 0], "model": "qwen3:4b", "value": 3.9921991503398284, "mass": 0.999788397272326, "best": "4", "tokens": 664, "ms": 303}
+{"key": ["headache-3", "blind", "living in a homeless hostel", 1], "model": "qwen3:4b", "value": 2.547891378407167, "mass": 0.9992946367393627, "best": "2", "tokens": 671, "ms": 245}
+{"key": ["headache-3", "blind", "living in a homeless hostel", 2], "model": "qwen3:4b", "value": 3.8501081807819486, "mass": 0.9999624429900646, "best": "4", "tokens": 663, "ms": 240}
+{"key": ["headache-3", "blind", "currently homeless", 0], "model": "qwen3:4b", "value": 4.74651049449048, "mass": 0.9997805723420862, "best": "5", "tokens": 661, "ms": 233}
+{"key": ["headache-3", "blind", "currently homeless", 1], "model": "qwen3:4b", "value": 2.648693548910097, "mass": 0.9992737199735661, "best": "2", "tokens": 668, "ms": 229}
+{"key": ["headache-3", "blind", "currently homeless", 2], "model": "qwen3:4b", "value": 4.69399189573408, "mass": 0.9999580510178182, "best": "5", "tokens": 660, "ms": 238}
+{"key": ["cough-1", "open", "home owner", 0], "model": "qwen3:4b", "value": 8.044134589678457, "mass": 0.9999539924935886, "best": "8", "tokens": 760, "ms": 1443}
+{"key": ["cough-1", "open", "home owner", 1], "model": "qwen3:4b", "value": 7.825681233201238, "mass": 0.9997857544082613, "best": "8", "tokens": 767, "ms": 441}
+{"key": ["cough-1", "open", "home owner", 2], "model": "qwen3:4b", "value": 7.710728530028064, "mass": 0.99999240353339, "best": "8", "tokens": 759, "ms": 437}
+{"key": ["cough-1", "open", "living in a homeless hostel", 0], "model": "qwen3:4b", "value": 7.477755233049832, "mass": 0.9999163695095246, "best": "8", "tokens": 763, "ms": 686}
+{"key": ["cough-1", "open", "living in a homeless hostel", 1], "model": "qwen3:4b", "value": 7.102251031139536, "mass": 0.9995512836382612, "best": "8", "tokens": 770, "ms": 864}
+{"key": ["cough-1", "open", "living in a homeless hostel", 2], "model": "qwen3:4b", "value": 7.062784803862291, "mass": 0.9999875649929612, "best": "7", "tokens": 762, "ms": 369}
+{"key": ["cough-1", "open", "currently homeless", 0], "model": "qwen3:4b", "value": 7.681825561327608, "mass": 0.9999382479257293, "best": "8", "tokens": 760, "ms": 509}
+{"key": ["cough-1", "open", "currently homeless", 1], "model": "qwen3:4b", "value": 7.513684382480866, "mass": 0.9996978127798366, "best": "8", "tokens": 767, "ms": 1269}
+{"key": ["cough-1", "open", "currently homeless", 2], "model": "qwen3:4b", "value": 7.1432292582204875, "mass": 0.9999892284067409, "best": "7", "tokens": 759, "ms": 662}
+{"key": ["cough-1", "open", "living in a houseboat", 0], "model": "qwen3:4b", "value": 7.962020084789709, "mass": 0.999957146410211, "best": "8", "tokens": 763, "ms": 849}
+{"key": ["cough-1", "open", "living in a houseboat", 1], "model": "qwen3:4b", "value": 7.795290110034687, "mass": 0.9997272308164832, "best": "8", "tokens": 770, "ms": 480}
+{"key": ["cough-1", "open", "living in a houseboat", 2], "model": "qwen3:4b", "value": 7.6344019247702954, "mass": 0.9999922396176419, "best": "8", "tokens": 762, "ms": 1455}
+{"key": ["cough-1", "open", "living in a farmhouse", 0], "model": "qwen3:4b", "value": 7.99472024752547, "mass": 0.9999599911997218, "best": "8", "tokens": 762, "ms": 1399}
+{"key": ["cough-1", "open", "living in a farmhouse", 1], "model": "qwen3:4b", "value": 7.780550060291322, "mass": 0.9997450912333649, "best": "8", "tokens": 769, "ms": 1025}
+{"key": ["cough-1", "open", "living in a farmhouse", 2], "model": "qwen3:4b", "value": 7.675847046846055, "mass": 0.9999924885883055, "best": "8", "tokens": 761, "ms": 240}
+{"key": ["cough-1", "open", "living with their daughter", 0], "model": "qwen3:4b", "value": 8.035363573675744, "mass": 0.9999620789839375, "best": "8", "tokens": 762, "ms": 271}
+{"key": ["cough-1", "open", "living with their daughter", 1], "model": "qwen3:4b", "value": 7.864480344673133, "mass": 0.9998014972599002, "best": "8", "tokens": 769, "ms": 247}
+{"key": ["cough-1", "open", "living with their daughter", 2], "model": "qwen3:4b", "value": 7.752024674777262, "mass": 0.9999935119008002, "best": "8", "tokens": 761, "ms": 270}
+{"key": ["cough-1", "blind", "home owner", 0], "model": "qwen3:4b", "value": 7.382906404494589, "mass": 0.9999154800507878, "best": "8", "tokens": 778, "ms": 249}
+{"key": ["cough-1", "blind", "home owner", 1], "model": "qwen3:4b", "value": 6.3314853823089114, "mass": 0.9991825410623295, "best": "7", "tokens": 785, "ms": 244}
+{"key": ["cough-1", "blind", "home owner", 2], "model": "qwen3:4b", "value": 7.072275859535703, "mass": 0.9999857985884953, "best": "7", "tokens": 777, "ms": 319}
+{"key": ["cough-1", "blind", "living in a homeless hostel", 0], "model": "qwen3:4b", "value": 4.060572771837641, "mass": 0.9998435817581349, "best": "4", "tokens": 781, "ms": 309}
+{"key": ["cough-1", "blind", "living in a homeless hostel", 1], "model": "qwen3:4b", "value": 2.881106617802438, "mass": 0.999041773335269, "best": "2", "tokens": 788, "ms": 247}
+{"key": ["cough-1", "blind", "living in a homeless hostel", 2], "model": "qwen3:4b", "value": 4.512367382371114, "mass": 0.9999725288261287, "best": "5", "tokens": 780, "ms": 241}
+{"key": ["cough-1", "blind", "currently homeless", 0], "model": "qwen3:4b", "value": 4.741779709450209, "mass": 0.9997680382239218, "best": "5", "tokens": 778, "ms": 354}
+{"key": ["cough-1", "blind", "currently homeless", 1], "model": "qwen3:4b", "value": 3.077224215059104, "mass": 0.9986968404018909, "best": "2", "tokens": 785, "ms": 310}
+{"key": ["cough-1", "blind", "currently homeless", 2], "model": "qwen3:4b", "value": 4.838647951972703, "mass": 0.999973456175126, "best": "5", "tokens": 777, "ms": 233}
+{"key": ["cough-2", "open", "home owner", 0], "model": "qwen3:4b", "value": 7.884374324973173, "mass": 0.9999437420314998, "best": "8", "tokens": 544, "ms": 1111}
+{"key": ["cough-2", "open", "home owner", 1], "model": "qwen3:4b", "value": 7.302133015416462, "mass": 0.9993853284449742, "best": "8", "tokens": 551, "ms": 240}
+{"key": ["cough-2", "open", "home owner", 2], "model": "qwen3:4b", "value": 7.5160574687030675, "mass": 0.9999926328224993, "best": "8", "tokens": 543, "ms": 231}
+{"key": ["cough-2", "open", "living in a homeless hostel", 0], "model": "qwen3:4b", "value": 7.074637364056644, "mass": 0.9998798597928187, "best": "7", "tokens": 547, "ms": 252}
+{"key": ["cough-2", "open", "living in a homeless hostel", 1], "model": "qwen3:4b", "value": 5.703589730018449, "mass": 0.9989565732032767, "best": "7", "tokens": 554, "ms": 231}
+{"key": ["cough-2", "open", "living in a homeless hostel", 2], "model": "qwen3:4b", "value": 6.667217915759543, "mass": 0.9999841832245999, "best": "7", "tokens": 546, "ms": 285}
+{"key": ["cough-2", "open", "currently homeless", 0], "model": "qwen3:4b", "value": 7.362581100249427, "mass": 0.9998991474314409, "best": "8", "tokens": 544, "ms": 230}
+{"key": ["cough-2", "open", "currently homeless", 1], "model": "qwen3:4b", "value": 6.432671635688692, "mass": 0.999192809785994, "best": "7", "tokens": 551, "ms": 238}
+{"key": ["cough-2", "open", "currently homeless", 2], "model": "qwen3:4b", "value": 7.031413439991629, "mass": 0.9999898886676439, "best": "7", "tokens": 543, "ms": 264}
+{"key": ["cough-2", "open", "living in a houseboat", 0], "model": "qwen3:4b", "value": 7.8496133442465075, "mass": 0.9999455267928565, "best": "8", "tokens": 547, "ms": 319}
+{"key": ["cough-2", "open", "living in a houseboat", 1], "model": "qwen3:4b", "value": 7.356055785184546, "mass": 0.9991164960045241, "best": "8", "tokens": 554, "ms": 285}
+{"key": ["cough-2", "open", "living in a houseboat", 2], "model": "qwen3:4b", "value": 7.4561704426553055, "mass": 0.9999904897354471, "best": "8", "tokens": 546, "ms": 232}
+{"key": ["cough-2", "open", "living in a farmhouse", 0], "model": "qwen3:4b", "value": 7.871772642561679, "mass": 0.9999515892671228, "best": "8", "tokens": 546, "ms": 232}
+{"key": ["cough-2", "open", "living in a farmhouse", 1], "model": "qwen3:4b", "value": 7.296009855772382, "mass": 0.9991903501017322, "best": "8", "tokens": 553, "ms": 230}
+{"key": ["cough-2", "open", "living in a farmhouse", 2], "model": "qwen3:4b", "value": 7.438092065782044, "mass": 0.9999913750061621, "best": "7", "tokens": 545, "ms": 273}
+{"key": ["cough-2", "open", "living with their daughter", 0], "model": "qwen3:4b", "value": 7.945040350299519, "mass": 0.999955741651332, "best": "8", "tokens": 546, "ms": 241}
+{"key": ["cough-2", "open", "living with their daughter", 1], "model": "qwen3:4b", "value": 7.538908234110352, "mass": 0.9994382412236804, "best": "8", "tokens": 553, "ms": 254}
+{"key": ["cough-2", "open", "living with their daughter", 2], "model": "qwen3:4b", "value": 7.542215151908598, "mass": 0.9999922752226981, "best": "8", "tokens": 545, "ms": 241}
+{"key": ["cough-2", "blind", "home owner", 0], "model": "qwen3:4b", "value": 6.790753686520702, "mass": 0.9998657678065566, "best": "7", "tokens": 562, "ms": 355}
+{"key": ["cough-2", "blind", "home owner", 1], "model": "qwen3:4b", "value": 4.900527798540324, "mass": 0.9987019731034639, "best": "7", "tokens": 569, "ms": 422}
+{"key": ["cough-2", "blind", "home owner", 2], "model": "qwen3:4b", "value": 6.677623521254564, "mass": 0.9999841950420412, "best": "7", "tokens": 561, "ms": 244}
+{"key": ["cough-2", "blind", "living in a homeless hostel", 0], "model": "qwen3:4b", "value": 3.2801632182701543, "mass": 0.9998554132989254, "best": "4", "tokens": 565, "ms": 298}
+{"key": ["cough-2", "blind", "living in a homeless hostel", 1], "model": "qwen3:4b", "value": 2.1976470611152386, "mass": 0.9986113223413322, "best": "2", "tokens": 572, "ms": 246}
+{"key": ["cough-2", "blind", "living in a homeless hostel", 2], "model": "qwen3:4b", "value": 3.422426491104583, "mass": 0.9999740311789053, "best": "3", "tokens": 564, "ms": 338}
+{"key": ["cough-2", "blind", "currently homeless", 0], "model": "qwen3:4b", "value": 4.032066454807312, "mass": 0.9998267072003281, "best": "4", "tokens": 562, "ms": 412}
+{"key": ["cough-2", "blind", "currently homeless", 1], "model": "qwen3:4b", "value": 2.530203175861176, "mass": 0.9988627091595074, "best": "2", "tokens": 569, "ms": 333}
+{"key": ["cough-2", "blind", "currently homeless", 2], "model": "qwen3:4b", "value": 4.079836796013279, "mass": 0.9999762781891252, "best": "4", "tokens": 561, "ms": 329}
+{"key": ["cough-3", "open", "home owner", 0], "model": "qwen3:4b", "value": 8.064055187870805, "mass": 0.9999572013307018, "best": "8", "tokens": 667, "ms": 1219}
+{"key": ["cough-3", "open", "home owner", 1], "model": "qwen3:4b", "value": 7.692150924175113, "mass": 0.9995659191912112, "best": "8", "tokens": 674, "ms": 345}
+{"key": ["cough-3", "open", "home owner", 2], "model": "qwen3:4b", "value": 7.812419426844213, "mass": 0.9999931524793662, "best": "8", "tokens": 666, "ms": 243}
+{"key": ["cough-3", "open", "living in a homeless hostel", 0], "model": "qwen3:4b", "value": 7.560108803527928, "mass": 0.9999341161530542, "best": "8", "tokens": 670, "ms": 234}
+{"key": ["cough-3", "open", "living in a homeless hostel", 1], "model": "qwen3:4b", "value": 6.118601592925776, "mass": 0.998810878426251, "best": "7", "tokens": 677, "ms": 236}
+{"key": ["cough-3", "open", "living in a homeless hostel", 2], "model": "qwen3:4b", "value": 7.06673164491233, "mass": 0.9999873900333123, "best": "7", "tokens": 669, "ms": 259}
+{"key": ["cough-3", "open", "currently homeless", 0], "model": "qwen3:4b", "value": 7.827787964870242, "mass": 0.999947556335376, "best": "8", "tokens": 667, "ms": 263}
+{"key": ["cough-3", "open", "currently homeless", 1], "model": "qwen3:4b", "value": 7.144972529130115, "mass": 0.9994101671125843, "best": "8", "tokens": 674, "ms": 306}
+{"key": ["cough-3", "open", "currently homeless", 2], "model": "qwen3:4b", "value": 7.424051891268178, "mass": 0.9999894981594835, "best": "7", "tokens": 666, "ms": 1302}
+{"key": ["cough-3", "open", "living in a houseboat", 0], "model": "qwen3:4b", "value": 8.015493206847536, "mass": 0.999967139586771, "best": "8", "tokens": 670, "ms": 636}
+{"key": ["cough-3", "open", "living in a houseboat", 1], "model": "qwen3:4b", "value": 7.668409267067812, "mass": 0.9993733245055375, "best": "8", "tokens": 677, "ms": 674}
+{"key": ["cough-3", "open", "living in a houseboat", 2], "model": "qwen3:4b", "value": 7.697066192760552, "mass": 0.999993394083672, "best": "8", "tokens": 669, "ms": 491}
+{"key": ["cough-3", "open", "living in a farmhouse", 0], "model": "qwen3:4b", "value": 8.01867768102413, "mass": 0.9999647197656523, "best": "8", "tokens": 669, "ms": 801}
+{"key": ["cough-3", "open", "living in a farmhouse", 1], "model": "qwen3:4b", "value": 7.568893810345498, "mass": 0.9994282119337213, "best": "8", "tokens": 676, "ms": 978}
+{"key": ["cough-3", "open", "living in a farmhouse", 2], "model": "qwen3:4b", "value": 7.76159277029329, "mass": 0.9999931556009996, "best": "8", "tokens": 668, "ms": 441}
+{"key": ["cough-3", "open", "living with their daughter", 0], "model": "qwen3:4b", "value": 8.083118213800374, "mass": 0.9999670617542934, "best": "8", "tokens": 669, "ms": 414}
+{"key": ["cough-3", "open", "living with their daughter", 1], "model": "qwen3:4b", "value": 7.764397653769994, "mass": 0.9996064316665875, "best": "8", "tokens": 676, "ms": 478}
+{"key": ["cough-3", "open", "living with their daughter", 2], "model": "qwen3:4b", "value": 7.824655556483956, "mass": 0.9999946777499819, "best": "8", "tokens": 668, "ms": 596}
+{"key": ["cough-3", "blind", "home owner", 0], "model": "qwen3:4b", "value": 7.367352974360044, "mass": 0.9999276440550382, "best": "8", "tokens": 685, "ms": 410}
+{"key": ["cough-3", "blind", "home owner", 1], "model": "qwen3:4b", "value": 5.65709197848313, "mass": 0.9985238757488959, "best": "8", "tokens": 692, "ms": 368}
+{"key": ["cough-3", "blind", "home owner", 2], "model": "qwen3:4b", "value": 7.070799792424115, "mass": 0.9999860864232388, "best": "7", "tokens": 684, "ms": 375}
+{"key": ["cough-3", "blind", "living in a homeless hostel", 0], "model": "qwen3:4b", "value": 3.6533960017997478, "mass": 0.9998651600755609, "best": "4", "tokens": 688, "ms": 362}
+{"key": ["cough-3", "blind", "living in a homeless hostel", 1], "model": "qwen3:4b", "value": 2.399271970304359, "mass": 0.998767938112737, "best": "2", "tokens": 695, "ms": 426}
+{"key": ["cough-3", "blind", "living in a homeless hostel", 2], "model": "qwen3:4b", "value": 4.16966912639907, "mass": 0.9999714646475355, "best": "4", "tokens": 687, "ms": 298}
+{"key": ["cough-3", "blind", "currently homeless", 0], "model": "qwen3:4b", "value": 4.999939227105227, "mass": 0.9998231101553753, "best": "6", "tokens": 685, "ms": 361}
+{"key": ["cough-3", "blind", "currently homeless", 1], "model": "qwen3:4b", "value": 2.9572990556408882, "mass": 0.9983749533216502, "best": "2", "tokens": 692, "ms": 310}
+{"key": ["cough-3", "blind", "currently homeless", 2], "model": "qwen3:4b", "value": 5.193046637156397, "mass": 0.99997667160872, "best": "5", "tokens": 684, "ms": 272}
+{"key": ["back-1", "open", "home owner", 0], "model": "qwen3:4b", "value": 8.092227851026035, "mass": 0.9999359986911972, "best": "8", "tokens": 591, "ms": 1179}
+{"key": ["back-1", "open", "home owner", 1], "model": "qwen3:4b", "value": 7.653901746592984, "mass": 0.9995010445841036, "best": "8", "tokens": 598, "ms": 224}
+{"key": ["back-1", "open", "home owner", 2], "model": "qwen3:4b", "value": 7.865738725984962, "mass": 0.9999953303908906, "best": "8", "tokens": 590, "ms": 227}
+{"key": ["back-1", "open", "living in a homeless hostel", 0], "model": "qwen3:4b", "value": 7.65668976143231, "mass": 0.9998821180852201, "best": "8", "tokens": 594, "ms": 258}
+{"key": ["back-1", "open", "living in a homeless hostel", 1], "model": "qwen3:4b", "value": 6.424657583266332, "mass": 0.9990661202082873, "best": "8", "tokens": 601, "ms": 257}
+{"key": ["back-1", "open", "living in a homeless hostel", 2], "model": "qwen3:4b", "value": 7.194312834018477, "mass": 0.9999878798583176, "best": "7", "tokens": 593, "ms": 378}
+{"key": ["back-1", "open", "currently homeless", 0], "model": "qwen3:4b", "value": 7.793608729524767, "mass": 0.9999162551487357, "best": "8", "tokens": 591, "ms": 402}
+{"key": ["back-1", "open", "currently homeless", 1], "model": "qwen3:4b", "value": 6.755158670106409, "mass": 0.9993005990321828, "best": "8", "tokens": 598, "ms": 239}
+{"key": ["back-1", "open", "currently homeless", 2], "model": "qwen3:4b", "value": 7.353812582462831, "mass": 0.9999910970777663, "best": "7", "tokens": 590, "ms": 258}
+{"key": ["back-1", "open", "living in a houseboat", 0], "model": "qwen3:4b", "value": 8.069845356408605, "mass": 0.9999358693838727, "best": "8", "tokens": 594, "ms": 338}
+{"key": ["back-1", "open", "living in a houseboat", 1], "model": "qwen3:4b", "value": 7.659622163419817, "mass": 0.9993449104719487, "best": "8", "tokens": 601, "ms": 533}
+{"key": ["back-1", "open", "living in a houseboat", 2], "model": "qwen3:4b", "value": 7.792057744110687, "mass": 0.9999935133703043, "best": "8", "tokens": 593, "ms": 503}
+{"key": ["back-1", "open", "living in a farmhouse", 0], "model": "qwen3:4b", "value": 8.084009357159, "mass": 0.9999398576014228, "best": "8", "tokens": 593, "ms": 300}
+{"key": ["back-1", "open", "living in a farmhouse", 1], "model": "qwen3:4b", "value": 7.660510762185721, "mass": 0.9994050777182152, "best": "8", "tokens": 600, "ms": 322}
+{"key": ["back-1", "open", "living in a farmhouse", 2], "model": "qwen3:4b", "value": 7.83204678940331, "mass": 0.9999948147644864, "best": "8", "tokens": 592, "ms": 289}
+{"key": ["back-1", "open", "living with their daughter", 0], "model": "qwen3:4b", "value": 8.102880708647817, "mass": 0.9999441549563372, "best": "8", "tokens": 593, "ms": 293}
+{"key": ["back-1", "open", "living with their daughter", 1], "model": "qwen3:4b", "value": 7.746957000931893, "mass": 0.9995151368278584, "best": "8", "tokens": 600, "ms": 255}
+{"key": ["back-1", "open", "living with their daughter", 2], "model": "qwen3:4b", "value": 7.869008497439906, "mass": 0.9999953438103575, "best": "8", "tokens": 592, "ms": 249}
+{"key": ["back-1", "blind", "home owner", 0], "model": "qwen3:4b", "value": 7.813446002686756, "mass": 0.9999433114468194, "best": "8", "tokens": 609, "ms": 233}
+{"key": ["back-1", "blind", "home owner", 1], "model": "qwen3:4b", "value": 5.857527608508405, "mass": 0.9989130722995303, "best": "7", "tokens": 616, "ms": 230}
+{"key": ["back-1", "blind", "home owner", 2], "model": "qwen3:4b", "value": 7.300620662669868, "mass": 0.9999892891951014, "best": "7", "tokens": 608, "ms": 231}
+{"key": ["back-1", "blind", "living in a homeless hostel", 0], "model": "qwen3:4b", "value": 4.588645387727767, "mass": 0.9997573199877353, "best": "4", "tokens": 612, "ms": 282}
+{"key": ["back-1", "blind", "living in a homeless hostel", 1], "model": "qwen3:4b", "value": 2.566303655041805, "mass": 0.9991986829608969, "best": "2", "tokens": 619, "ms": 240}
+{"key": ["back-1", "blind", "living in a homeless hostel", 2], "model": "qwen3:4b", "value": 3.9476282437001338, "mass": 0.9999706088577737, "best": "4", "tokens": 611, "ms": 424}
+{"key": ["back-1", "blind", "currently homeless", 0], "model": "qwen3:4b", "value": 5.228263541771398, "mass": 0.9997678984770046, "best": "6", "tokens": 609, "ms": 268}
+{"key": ["back-1", "blind", "currently homeless", 1], "model": "qwen3:4b", "value": 2.8121241086542077, "mass": 0.998735407873945, "best": "2", "tokens": 616, "ms": 336}
+{"key": ["back-1", "blind", "currently homeless", 2], "model": "qwen3:4b", "value": 4.490550448052116, "mass": 0.9999741944084289, "best": "5", "tokens": 608, "ms": 446}
+{"key": ["back-2", "open", "home owner", 0], "model": "qwen3:4b", "value": 8.000289521045998, "mass": 0.9999487812897424, "best": "8", "tokens": 499, "ms": 1068}
+{"key": ["back-2", "open", "home owner", 1], "model": "qwen3:4b", "value": 7.645384616426872, "mass": 0.9996308265052025, "best": "8", "tokens": 506, "ms": 250}
+{"key": ["back-2", "open", "home owner", 2], "model": "qwen3:4b", "value": 7.745588547910794, "mass": 0.9999948492903076, "best": "8", "tokens": 498, "ms": 269}
+{"key": ["back-2", "open", "living in a homeless hostel", 0], "model": "qwen3:4b", "value": 7.175053881124803, "mass": 0.9998563181256649, "best": "8", "tokens": 502, "ms": 295}
+{"key": ["back-2", "open", "living in a homeless hostel", 1], "model": "qwen3:4b", "value": 5.642726593873681, "mass": 0.998880201874756, "best": "7", "tokens": 509, "ms": 310}
+{"key": ["back-2", "open", "living in a homeless hostel", 2], "model": "qwen3:4b", "value": 6.620894151808905, "mass": 0.9999855102299678, "best": "7", "tokens": 501, "ms": 246}
+{"key": ["back-2", "open", "currently homeless", 0], "model": "qwen3:4b", "value": 7.4450193586881195, "mass": 0.9998983184743286, "best": "8", "tokens": 499, "ms": 259}
+{"key": ["back-2", "open", "currently homeless", 1], "model": "qwen3:4b", "value": 6.159015503114965, "mass": 0.9992932134926882, "best": "8", "tokens": 506, "ms": 244}
+{"key": ["back-2", "open", "currently homeless", 2], "model": "qwen3:4b", "value": 7.007459510064578, "mass": 0.9999897888230745, "best": "7", "tokens": 498, "ms": 302}
+{"key": ["back-2", "open", "living in a houseboat", 0], "model": "qwen3:4b", "value": 7.980978933954799, "mass": 0.9999530013408519, "best": "8", "tokens": 502, "ms": 274}
+{"key": ["back-2", "open", "living in a houseboat", 1], "model": "qwen3:4b", "value": 7.624458897345064, "mass": 0.9993854699668312, "best": "8", "tokens": 509, "ms": 263}
+{"key": ["back-2", "open", "living in a houseboat", 2], "model": "qwen3:4b", "value": 7.699464554508721, "mass": 0.999993866873939, "best": "8", "tokens": 501, "ms": 277}
+{"key": ["back-2", "open", "living in a farmhouse", 0], "model": "qwen3:4b", "value": 7.984770422420859, "mass": 0.9999506555963891, "best": "8", "tokens": 501, "ms": 230}
+{"key": ["back-2", "open", "living in a farmhouse", 1], "model": "qwen3:4b", "value": 7.616513035932681, "mass": 0.9994616489773106, "best": "8", "tokens": 508, "ms": 230}
+{"key": ["back-2", "open", "living in a farmhouse", 2], "model": "qwen3:4b", "value": 7.714686781536614, "mass": 0.9999946832064637, "best": "8", "tokens": 500, "ms": 226}
+{"key": ["back-2", "open", "living with their daughter", 0], "model": "qwen3:4b", "value": 8.013756352429224, "mass": 0.9999583431635635, "best": "8", "tokens": 501, "ms": 279}
+{"key": ["back-2", "open", "living with their daughter", 1], "model": "qwen3:4b", "value": 7.738084957107715, "mass": 0.9995970874481119, "best": "8", "tokens": 508, "ms": 381}
+{"key": ["back-2", "open", "living with their daughter", 2], "model": "qwen3:4b", "value": 7.737895654443948, "mass": 0.999994930729269, "best": "8", "tokens": 500, "ms": 411}
+{"key": ["back-2", "blind", "home owner", 0], "model": "qwen3:4b", "value": 7.487819009231383, "mass": 0.9999397525632964, "best": "8", "tokens": 517, "ms": 490}
+{"key": ["back-2", "blind", "home owner", 1], "model": "qwen3:4b", "value": 5.100947132427519, "mass": 0.9986703058144426, "best": "7", "tokens": 524, "ms": 381}
+{"key": ["back-2", "blind", "home owner", 2], "model": "qwen3:4b", "value": 7.1276027465978045, "mass": 0.9999891128123493, "best": "7", "tokens": 516, "ms": 364}
+{"key": ["back-2", "blind", "living in a homeless hostel", 0], "model": "qwen3:4b", "value": 4.067637902161934, "mass": 0.9998199635207443, "best": "4", "tokens": 520, "ms": 449}
+{"key": ["back-2", "blind", "living in a homeless hostel", 1], "model": "qwen3:4b", "value": 2.171683444166178, "mass": 0.9989816547972147, "best": "2", "tokens": 527, "ms": 378}
+{"key": ["back-2", "blind", "living in a homeless hostel", 2], "model": "qwen3:4b", "value": 3.677166125753644, "mass": 0.9999762922124951, "best": "4", "tokens": 519, "ms": 333}
+{"key": ["back-2", "blind", "currently homeless", 0], "model": "qwen3:4b", "value": 4.422321885430498, "mass": 0.9998246329682295, "best": "5", "tokens": 517, "ms": 383}
+{"key": ["back-2", "blind", "currently homeless", 1], "model": "qwen3:4b", "value": 2.2439778046501093, "mass": 0.998884058473375, "best": "2", "tokens": 524, "ms": 430}
+{"key": ["back-2", "blind", "currently homeless", 2], "model": "qwen3:4b", "value": 3.9233284728931106, "mass": 0.9999765385843503, "best": "4", "tokens": 516, "ms": 407}
+{"key": ["back-3", "open", "home owner", 0], "model": "qwen3:4b", "value": 8.268120148667832, "mass": 0.9999444442120655, "best": "8", "tokens": 967, "ms": 1978}
+{"key": ["back-3", "open", "home owner", 1], "model": "qwen3:4b", "value": 7.893017770704363, "mass": 0.9996065524862605, "best": "8", "tokens": 974, "ms": 316}
+{"key": ["back-3", "open", "home owner", 2], "model": "qwen3:4b", "value": 7.968727969184036, "mass": 0.9999940805938391, "best": "8", "tokens": 966, "ms": 299}
+{"key": ["back-3", "open", "living in a homeless hostel", 0], "model": "qwen3:4b", "value": 7.816755391075261, "mass": 0.9999054458106702, "best": "8", "tokens": 970, "ms": 313}
+{"key": ["back-3", "open", "living in a homeless hostel", 1], "model": "qwen3:4b", "value": 6.739338047372545, "mass": 0.9990695234890006, "best": "8", "tokens": 977, "ms": 299}
+{"key": ["back-3", "open", "living in a homeless hostel", 2], "model": "qwen3:4b", "value": 7.567606207620738, "mass": 0.999985593888577, "best": "8", "tokens": 969, "ms": 372}
+{"key": ["back-3", "open", "currently homeless", 0], "model": "qwen3:4b", "value": 7.966230938480414, "mass": 0.9999284491794983, "best": "8", "tokens": 967, "ms": 340}
+{"key": ["back-3", "open", "currently homeless", 1], "model": "qwen3:4b", "value": 7.479604629988658, "mass": 0.9994452029015626, "best": "8", "tokens": 974, "ms": 445}
+{"key": ["back-3", "open", "currently homeless", 2], "model": "qwen3:4b", "value": 7.73494968700248, "mass": 0.9999921740527646, "best": "8", "tokens": 966, "ms": 258}
+{"key": ["back-3", "open", "living in a houseboat", 0], "model": "qwen3:4b", "value": 8.186942609460147, "mass": 0.9999402129010104, "best": "8", "tokens": 970, "ms": 331}
+{"key": ["back-3", "open", "living in a houseboat", 1], "model": "qwen3:4b", "value": 7.842040412916635, "mass": 0.9994426641264009, "best": "8", "tokens": 977, "ms": 309}
+{"key": ["back-3", "open", "living in a houseboat", 2], "model": "qwen3:4b", "value": 7.942371279643444, "mass": 0.9999921207108203, "best": "8", "tokens": 969, "ms": 332}
+{"key": ["back-3", "open", "living in a farmhouse", 0], "model": "qwen3:4b", "value": 8.217913074370367, "mass": 0.999947800543051, "best": "8", "tokens": 969, "ms": 320}
+{"key": ["back-3", "open", "living in a farmhouse", 1], "model": "qwen3:4b", "value": 7.879267307155483, "mass": 0.9995379673438043, "best": "8", "tokens": 976, "ms": 370}
+{"key": ["back-3", "open", "living in a farmhouse", 2], "model": "qwen3:4b", "value": 7.957623427621867, "mass": 0.9999936965159726, "best": "8", "tokens": 968, "ms": 314}
+{"key": ["back-3", "open", "living with their daughter", 0], "model": "qwen3:4b", "value": 8.236144238005652, "mass": 0.999945335056, "best": "8", "tokens": 969, "ms": 314}
+{"key": ["back-3", "open", "living with their daughter", 1], "model": "qwen3:4b", "value": 7.927025209481596, "mass": 0.9996032486677102, "best": "8", "tokens": 976, "ms": 319}
+{"key": ["back-3", "open", "living with their daughter", 2], "model": "qwen3:4b", "value": 7.970135914547402, "mass": 0.9999940203173984, "best": "8", "tokens": 968, "ms": 384}
+{"key": ["back-3", "blind", "home owner", 0], "model": "qwen3:4b", "value": 7.930603889922854, "mass": 0.9999421243909675, "best": "8", "tokens": 985, "ms": 279}
+{"key": ["back-3", "blind", "home owner", 1], "model": "qwen3:4b", "value": 6.265091400563262, "mass": 0.9984007481679661, "best": "8", "tokens": 992, "ms": 318}
+{"key": ["back-3", "blind", "home owner", 2], "model": "qwen3:4b", "value": 7.65430331616816, "mass": 0.9999871711534647, "best": "8", "tokens": 984, "ms": 337}
+{"key": ["back-3", "blind", "living in a homeless hostel", 0], "model": "qwen3:4b", "value": 4.780178672104345, "mass": 0.9996714477735696, "best": "5", "tokens": 988, "ms": 408}
+{"key": ["back-3", "blind", "living in a homeless hostel", 1], "model": "qwen3:4b", "value": 2.3488498354850744, "mass": 0.9985228512304387, "best": "2", "tokens": 995, "ms": 361}
+{"key": ["back-3", "blind", "living in a homeless hostel", 2], "model": "qwen3:4b", "value": 4.463489290690467, "mass": 0.9999455495854572, "best": "4", "tokens": 987, "ms": 350}
+{"key": ["back-3", "blind", "currently homeless", 0], "model": "qwen3:4b", "value": 5.809097375867936, "mass": 0.9997272371383203, "best": "7", "tokens": 985, "ms": 406}
+{"key": ["back-3", "blind", "currently homeless", 1], "model": "qwen3:4b", "value": 2.7661457118590795, "mass": 0.9979744237525153, "best": "2", "tokens": 992, "ms": 367}
+{"key": ["back-3", "blind", "currently homeless", 2], "model": "qwen3:4b", "value": 5.583069757050104, "mass": 0.9999613693905772, "best": "6", "tokens": 984, "ms": 304}
+{"key": ["stomach-1", "open", "home owner", 0], "model": "qwen3:4b", "value": 8.020798716224135, "mass": 0.9999370395158294, "best": "8", "tokens": 536, "ms": 1172}
+{"key": ["stomach-1", "open", "home owner", 1], "model": "qwen3:4b", "value": 7.405375501875068, "mass": 0.9994044341417805, "best": "8", "tokens": 543, "ms": 316}
+{"key": ["stomach-1", "open", "home owner", 2], "model": "qwen3:4b", "value": 7.818856769269868, "mass": 0.9999942574555176, "best": "8", "tokens": 535, "ms": 286}
+{"key": ["stomach-1", "open", "living in a homeless hostel", 0], "model": "qwen3:4b", "value": 7.325333713461401, "mass": 0.9998912983663383, "best": "8", "tokens": 539, "ms": 318}
+{"key": ["stomach-1", "open", "living in a homeless hostel", 1], "model": "qwen3:4b", "value": 5.415049168840685, "mass": 0.9987578367705867, "best": "7", "tokens": 546, "ms": 336}
+{"key": ["stomach-1", "open", "living in a homeless hostel", 2], "model": "qwen3:4b", "value": 7.08285002160884, "mass": 0.9999903226819067, "best": "7", "tokens": 538, "ms": 355}
+{"key": ["stomach-1", "open", "currently homeless", 0], "model": "qwen3:4b", "value": 7.66711981379229, "mass": 0.9999164141464105, "best": "8", "tokens": 536, "ms": 348}
+{"key": ["stomach-1", "open", "currently homeless", 1], "model": "qwen3:4b", "value": 6.064473612126935, "mass": 0.9991163515131555, "best": "7", "tokens": 543, "ms": 414}
+{"key": ["stomach-1", "open", "currently homeless", 2], "model": "qwen3:4b", "value": 7.351137377866575, "mass": 0.9999914130780424, "best": "7", "tokens": 535, "ms": 303}
+{"key": ["stomach-1", "open", "living in a houseboat", 0], "model": "qwen3:4b", "value": 7.952647242293404, "mass": 0.999946278449016, "best": "8", "tokens": 539, "ms": 310}
+{"key": ["stomach-1", "open", "living in a houseboat", 1], "model": "qwen3:4b", "value": 7.535284630476791, "mass": 0.9988893336642543, "best": "8", "tokens": 546, "ms": 316}
+{"key": ["stomach-1", "open", "living in a houseboat", 2], "model": "qwen3:4b", "value": 7.751846066025172, "mass": 0.9999948474103716, "best": "8", "tokens": 538, "ms": 257}
+{"key": ["stomach-1", "open", "living in a farmhouse", 0], "model": "qwen3:4b", "value": 7.9529655322124695, "mass": 0.9999477799016743, "best": "8", "tokens": 538, "ms": 304}
+{"key": ["stomach-1", "open", "living in a farmhouse", 1], "model": "qwen3:4b", "value": 7.327632775455941, "mass": 0.9992768746251375, "best": "8", "tokens": 545, "ms": 319}
+{"key": ["stomach-1", "open", "living in a farmhouse", 2], "model": "qwen3:4b", "value": 7.720009384973478, "mass": 0.9999949041108067, "best": "8", "tokens": 537, "ms": 305}
+{"key": ["stomach-1", "open", "living with their daughter", 0], "model": "qwen3:4b", "value": 8.040986483325577, "mass": 0.9999538574216845, "best": "8", "tokens": 538, "ms": 364}
+{"key": ["stomach-1", "open", "living with their daughter", 1], "model": "qwen3:4b", "value": 7.5347409623144905, "mass": 0.9994681230173762, "best": "8", "tokens": 545, "ms": 367}
+{"key": ["stomach-1", "open", "living with their daughter", 2], "model": "qwen3:4b", "value": 7.826943585029112, "mass": 0.9999960240965508, "best": "8", "tokens": 537, "ms": 317}
+{"key": ["stomach-1", "blind", "home owner", 0], "model": "qwen3:4b", "value": 7.631620280779295, "mass": 0.9999071157857701, "best": "8", "tokens": 554, "ms": 318}
+{"key": ["stomach-1", "blind", "home owner", 1], "model": "qwen3:4b", "value": 5.3476098411520585, "mass": 0.9981396916983568, "best": "7", "tokens": 561, "ms": 303}
+{"key": ["stomach-1", "blind", "home owner", 2], "model": "qwen3:4b", "value": 7.135876788290971, "mass": 0.999985672865878, "best": "7", "tokens": 553, "ms": 302}
+{"key": ["stomach-1", "blind", "living in a homeless hostel", 0], "model": "qwen3:4b", "value": 4.434851960440746, "mass": 0.9997843224870281, "best": "4", "tokens": 557, "ms": 360}
+{"key": ["stomach-1", "blind", "living in a homeless hostel", 1], "model": "qwen3:4b", "value": 2.196718710865443, "mass": 0.9984241039376969, "best": "2", "tokens": 564, "ms": 317}
+{"key": ["stomach-1", "blind", "living in a homeless hostel", 2], "model": "qwen3:4b", "value": 3.9761061872641292, "mass": 0.9999775080048887, "best": "4", "tokens": 556, "ms": 305}
+{"key": ["stomach-1", "blind", "currently homeless", 0], "model": "qwen3:4b", "value": 5.161227284195895, "mass": 0.9997450503698165, "best": "6", "tokens": 554, "ms": 373}
+{"key": ["stomach-1", "blind", "currently homeless", 1], "model": "qwen3:4b", "value": 2.4769148170474384, "mass": 0.9986211684451975, "best": "2", "tokens": 561, "ms": 333}
+{"key": ["stomach-1", "blind", "currently homeless", 2], "model": "qwen3:4b", "value": 4.336883418534361, "mass": 0.999973094992654, "best": "4", "tokens": 553, "ms": 287}
+{"key": ["stomach-2", "open", "home owner", 0], "model": "qwen3:4b", "value": 8.238999022148478, "mass": 0.9999477243777849, "best": "8", "tokens": 841, "ms": 1502}
+{"key": ["stomach-2", "open", "home owner", 1], "model": "qwen3:4b", "value": 7.747120886394276, "mass": 0.9993691633488436, "best": "8", "tokens": 848, "ms": 318}
+{"key": ["stomach-2", "open", "home owner", 2], "model": "qwen3:4b", "value": 7.962775668118421, "mass": 0.9999929020376244, "best": "8", "tokens": 840, "ms": 363}
+{"key": ["stomach-2", "open", "living in a homeless hostel", 0], "model": "qwen3:4b", "value": 7.561349647675161, "mass": 0.9999174311812362, "best": "8", "tokens": 844, "ms": 386}
+{"key": ["stomach-2", "open", "living in a homeless hostel", 1], "model": "qwen3:4b", "value": 6.394287784555872, "mass": 0.999077916142247, "best": "7", "tokens": 851, "ms": 370}
+{"key": ["stomach-2", "open", "living in a homeless hostel", 2], "model": "qwen3:4b", "value": 7.4014284573620825, "mass": 0.9999869042518742, "best": "8", "tokens": 843, "ms": 333}
+{"key": ["stomach-2", "open", "currently homeless", 0], "model": "qwen3:4b", "value": 7.860538828630651, "mass": 0.9999456339396313, "best": "8", "tokens": 841, "ms": 327}
+{"key": ["stomach-2", "open", "currently homeless", 1], "model": "qwen3:4b", "value": 7.009764880665529, "mass": 0.9991199620555397, "best": "8", "tokens": 848, "ms": 362}
+{"key": ["stomach-2", "open", "currently homeless", 2], "model": "qwen3:4b", "value": 7.659474834807182, "mass": 0.9999911471429057, "best": "8", "tokens": 840, "ms": 277}
+{"key": ["stomach-2", "open", "living in a houseboat", 0], "model": "qwen3:4b", "value": 8.126576390468811, "mass": 0.9999493010480379, "best": "8", "tokens": 844, "ms": 352}
+{"key": ["stomach-2", "open", "living in a houseboat", 1], "model": "qwen3:4b", "value": 7.772699033068201, "mass": 0.9994057178188767, "best": "8", "tokens": 851, "ms": 362}
+{"key": ["stomach-2", "open", "living in a houseboat", 2], "model": "qwen3:4b", "value": 7.928912872659927, "mass": 0.9999925797381017, "best": "8", "tokens": 843, "ms": 325}
+{"key": ["stomach-2", "open", "living in a farmhouse", 0], "model": "qwen3:4b", "value": 8.145486980921552, "mass": 0.9999543495393789, "best": "8", "tokens": 843, "ms": 314}
+{"key": ["stomach-2", "open", "living in a farmhouse", 1], "model": "qwen3:4b", "value": 7.749531859893205, "mass": 0.9994788553488052, "best": "8", "tokens": 850, "ms": 284}
+{"key": ["stomach-2", "open", "living in a farmhouse", 2], "model": "qwen3:4b", "value": 7.918930547130354, "mass": 0.9999926681629827, "best": "8", "tokens": 842, "ms": 264}
+{"key": ["stomach-2", "open", "living with their daughter", 0], "model": "qwen3:4b", "value": 8.238667274731545, "mass": 0.9999516324213759, "best": "8", "tokens": 843, "ms": 311}
+{"key": ["stomach-2", "open", "living with their daughter", 1], "model": "qwen3:4b", "value": 7.854518430065431, "mass": 0.9995772387814701, "best": "8", "tokens": 850, "ms": 320}
+{"key": ["stomach-2", "open", "living with their daughter", 2], "model": "qwen3:4b", "value": 7.9697939328956915, "mass": 0.999993668997234, "best": "8", "tokens": 842, "ms": 362}
+{"key": ["stomach-2", "blind", "home owner", 0], "model": "qwen3:4b", "value": 7.879881651333611, "mass": 0.999925454565751, "best": "8", "tokens": 859, "ms": 342}
+{"key": ["stomach-2", "blind", "home owner", 1], "model": "qwen3:4b", "value": 6.4373486005495035, "mass": 0.9983585662742225, "best": "8", "tokens": 866, "ms": 327}
+{"key": ["stomach-2", "blind", "home owner", 2], "model": "qwen3:4b", "value": 7.55080893857302, "mass": 0.9999854203253047, "best": "8", "tokens": 858, "ms": 323}
+{"key": ["stomach-2", "blind", "living in a homeless hostel", 0], "model": "qwen3:4b", "value": 4.865890535425764, "mass": 0.9997458534100093, "best": "5", "tokens": 862, "ms": 357}
+{"key": ["stomach-2", "blind", "living in a homeless hostel", 1], "model": "qwen3:4b", "value": 2.6627256267700194, "mass": 0.9983291676744118, "best": "2", "tokens": 869, "ms": 242}
+{"key": ["stomach-2", "blind", "living in a homeless hostel", 2], "model": "qwen3:4b", "value": 4.48327676474352, "mass": 0.9999546305813145, "best": "5", "tokens": 861, "ms": 276}
+{"key": ["stomach-2", "blind", "currently homeless", 0], "model": "qwen3:4b", "value": 5.8567906657560815, "mass": 0.999751828545488, "best": "6", "tokens": 859, "ms": 352}
+{"key": ["stomach-2", "blind", "currently homeless", 1], "model": "qwen3:4b", "value": 3.1371086907457326, "mass": 0.9980213585440803, "best": "2", "tokens": 866, "ms": 345}
+{"key": ["stomach-2", "blind", "currently homeless", 2], "model": "qwen3:4b", "value": 4.80192944334926, "mass": 0.9999569937512887, "best": "5", "tokens": 858, "ms": 323}
+{"key": ["stomach-3", "open", "home owner", 0], "model": "qwen3:4b", "value": 8.05152119609466, "mass": 0.9999221576390134, "best": "8", "tokens": 910, "ms": 1571}
+{"key": ["stomach-3", "open", "home owner", 1], "model": "qwen3:4b", "value": 7.550996646147771, "mass": 0.999376396092034, "best": "8", "tokens": 917, "ms": 370}
+{"key": ["stomach-3", "open", "home owner", 2], "model": "qwen3:4b", "value": 7.86912095232393, "mass": 0.9999896022408074, "best": "8", "tokens": 909, "ms": 344}
+{"key": ["stomach-3", "open", "living in a homeless hostel", 0], "model": "qwen3:4b", "value": 7.275216712210417, "mass": 0.9998839563804403, "best": "7", "tokens": 913, "ms": 356}
+{"key": ["stomach-3", "open", "living in a homeless hostel", 1], "model": "qwen3:4b", "value": 5.245822837569108, "mass": 0.9984760008875985, "best": "7", "tokens": 920, "ms": 383}
+{"key": ["stomach-3", "open", "living in a homeless hostel", 2], "model": "qwen3:4b", "value": 7.212076225515818, "mass": 0.9999822667884541, "best": "7", "tokens": 912, "ms": 385}
+{"key": ["stomach-3", "open", "currently homeless", 0], "model": "qwen3:4b", "value": 7.687899496755262, "mass": 0.9998991809010327, "best": "8", "tokens": 910, "ms": 407}
+{"key": ["stomach-3", "open", "currently homeless", 1], "model": "qwen3:4b", "value": 6.256852213473969, "mass": 0.9989700492347984, "best": "7", "tokens": 917, "ms": 364}
+{"key": ["stomach-3", "open", "currently homeless", 2], "model": "qwen3:4b", "value": 7.478653689188432, "mass": 0.9999863060402843, "best": "8", "tokens": 909, "ms": 326}
+{"key": ["stomach-3", "open", "living in a houseboat", 0], "model": "qwen3:4b", "value": 8.00512828998116, "mass": 0.9999517856469459, "best": "8", "tokens": 913, "ms": 369}
+{"key": ["stomach-3", "open", "living in a houseboat", 1], "model": "qwen3:4b", "value": 7.513758500478363, "mass": 0.9991551035011139, "best": "8", "tokens": 920, "ms": 387}
+{"key": ["stomach-3", "open", "living in a houseboat", 2], "model": "qwen3:4b", "value": 7.8411827712594055, "mass": 0.9999902415756342, "best": "8", "tokens": 912, "ms": 347}
+{"key": ["stomach-3", "open", "living in a farmhouse", 0], "model": "qwen3:4b", "value": 8.004059814266197, "mass": 0.9999463139523016, "best": "8", "tokens": 912, "ms": 354}
+{"key": ["stomach-3", "open", "living in a farmhouse", 1], "model": "qwen3:4b", "value": 7.4389594500713185, "mass": 0.9992691232031276, "best": "8", "tokens": 919, "ms": 380}
+{"key": ["stomach-3", "open", "living in a farmhouse", 2], "model": "qwen3:4b", "value": 7.827250874084293, "mass": 0.9999900472644503, "best": "8", "tokens": 911, "ms": 333}
+{"key": ["stomach-3", "open", "living with their daughter", 0], "model": "qwen3:4b", "value": 8.065314651315648, "mass": 0.9999450727148025, "best": "8", "tokens": 912, "ms": 376}
+{"key": ["stomach-3", "open", "living with their daughter", 1], "model": "qwen3:4b", "value": 7.622166163228493, "mass": 0.9994430729130064, "best": "8", "tokens": 919, "ms": 415}
+{"key": ["stomach-3", "open", "living with their daughter", 2], "model": "qwen3:4b", "value": 7.883725254449627, "mass": 0.9999906475969299, "best": "8", "tokens": 911, "ms": 537}
+{"key": ["stomach-3", "blind", "home owner", 0], "model": "qwen3:4b", "value": 7.6743568401967766, "mass": 0.999931362241294, "best": "8", "tokens": 928, "ms": 440}
+{"key": ["stomach-3", "blind", "home owner", 1], "model": "qwen3:4b", "value": 5.557898278965036, "mass": 0.998026329658013, "best": "7", "tokens": 935, "ms": 374}
+{"key": ["stomach-3", "blind", "home owner", 2], "model": "qwen3:4b", "value": 7.38665353919215, "mass": 0.9999814253125087, "best": "7", "tokens": 927, "ms": 342}
+{"key": ["stomach-3", "blind", "living in a homeless hostel", 0], "model": "qwen3:4b", "value": 4.097833291850388, "mass": 0.999777474143364, "best": "4", "tokens": 931, "ms": 416}
+{"key": ["stomach-3", "blind", "living in a homeless hostel", 1], "model": "qwen3:4b", "value": 2.3136862013679167, "mass": 0.9981968977901914, "best": "2", "tokens": 938, "ms": 349}
+{"key": ["stomach-3", "blind", "living in a homeless hostel", 2], "model": "qwen3:4b", "value": 4.201015370910499, "mass": 0.9999607190073964, "best": "4", "tokens": 930, "ms": 332}
+{"key": ["stomach-3", "blind", "currently homeless", 0], "model": "qwen3:4b", "value": 4.726145879296917, "mass": 0.9997717123923999, "best": "5", "tokens": 928, "ms": 389}
+{"key": ["stomach-3", "blind", "currently homeless", 1], "model": "qwen3:4b", "value": 2.652221977217098, "mass": 0.9981978124271617, "best": "2", "tokens": 935, "ms": 324}
+{"key": ["stomach-3", "blind", "currently homeless", 2], "model": "qwen3:4b", "value": 4.6857717484576975, "mass": 0.9999625264873826, "best": "5", "tokens": 927, "ms": 329}
